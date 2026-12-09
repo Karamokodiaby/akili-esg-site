@@ -1799,6 +1799,15 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
+  // Lien direct vers un onglet : akiliesg.com/#territoires, /#services…
+  // (cible des redirections 301 des anciennes pages de 360regions.com).
+  function ouvrirAncre() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (id && /^[a-z-]+$/.test(id) && document.getElementById('page-' + id)) showPage(id);
+  }
+  window.addEventListener('hashchange', ouvrirAncre);
+  document.addEventListener('DOMContentLoaded', ouvrirAncre);
+
   // ========== MENU MOBILE ==========
   function toggleMobileMenu() {
     const menu = document.getElementById('mobile-menu');
