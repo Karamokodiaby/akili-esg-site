@@ -403,6 +403,71 @@
     .hs-voir { order: 3; width: 100%; text-align: left; padding: 0 0 0 54px; }
     .hs-items { grid-template-columns: 1fr; }
   }
+
+  /* ── Pôle Territoires : présentation (reprise de l'ancienne page À propos de 360regions.com, aux couleurs AKILI) ── */
+  .tz-section { padding: 88px 64px; }
+  .tz-creme { background: var(--cream-dark); }
+  .tz-sur { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ochre); margin-bottom: 14px; }
+  .tz-titre { font-family: var(--font-display); font-weight: 600; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.08; color: var(--forest); margin-bottom: 24px; }
+  .tz-chapo { max-width: 680px; font-size: 18px; color: rgba(245,240,230,.75); margin-top: -8px; }
+  .tz-histoire { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 56px; align-items: center; max-width: 1280px; margin: 0 auto; }
+  .tz-texte p:not(.tz-sur) { font-size: 17px; color: var(--text-muted); margin-bottom: 16px; }
+  .tz-citation { margin: 0; display: flex; flex-direction: column; gap: 28px; padding: 44px 44px 36px; border-radius: 28px; background: linear-gradient(160deg, var(--forest) 0%, var(--forest-mid) 100%); box-shadow: 0 30px 60px rgba(27,50,40,.22); }
+  .tz-guillemet { font-family: var(--font-display); font-size: 110px; line-height: .55; color: var(--ochre-light); height: 44px; }
+  .tz-citation blockquote { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.3; color: #fff; }
+  .tz-citation figcaption { display: flex; align-items: center; gap: 16px; font-size: 15px; color: rgba(245,240,230,.7); line-height: 1.5; }
+  .tz-citation figcaption strong { color: var(--ochre-light); font-weight: 600; }
+  .tz-medaillon { width: 54px; height: 54px; flex-shrink: 0; border-radius: 50%; border: 2px solid var(--ochre-light); display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 26px; color: var(--ochre-light); }
+  .tz-duo { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 32px; max-width: 1280px; margin: 0 auto; }
+  .tz-carte { padding: 44px 40px; border-radius: 28px; display: flex; flex-direction: column; gap: 14px; }
+  .tz-carte h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(28px, 2.8vw, 38px); line-height: 1.1; }
+  .tz-carte p:not(.tz-carte-sur) { font-size: 17px; line-height: 1.7; }
+  .tz-carte-sur { font-size: 13px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+  .tz-carte-ocre { background: linear-gradient(135deg, #EBC48D 0%, var(--ochre-light) 55%, var(--ochre) 100%); color: var(--forest); }
+  .tz-carte-ocre p:not(.tz-carte-sur) { color: #33402F; }
+  .tz-carte-foret { background: linear-gradient(160deg, var(--forest) 0%, var(--forest-light) 100%); color: #fff; }
+  .tz-carte-foret .tz-carte-sur { color: var(--ochre-light); }
+  .tz-carte-foret p:not(.tz-carte-sur) { color: rgba(245,240,230,.8); }
+  .tz-section > .tz-sur, .tz-section > .tz-titre, .tz-section > .tz-chapo, .tz-etapes, .tz-membres, .tz-final { max-width: 1280px; margin-left: auto; margin-right: auto; }
+  .tz-etapes { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; margin-top: 16px; }
+  .tz-etape { position: relative; padding: 36px 32px 32px; border-radius: 24px; background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--ochre-light); transition: transform .2s ease, box-shadow .2s ease; }
+  .tz-etape:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(27,50,40,.1); }
+  .tz-num { position: absolute; right: 28px; top: 20px; font-family: var(--font-display); font-weight: 700; font-size: 56px; line-height: 1; color: rgba(200,133,58,.22); }
+  .tz-ico { width: 56px; height: 56px; border-radius: 16px; background: var(--forest); display: inline-flex; align-items: center; justify-content: center; margin-bottom: 22px; }
+  .tz-ico svg { width: 26px; height: 26px; fill: none; stroke: var(--ochre-light); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .tz-etape h3 { font-family: var(--font-display); font-weight: 600; font-size: 28px; color: var(--forest); margin-bottom: 10px; }
+  .tz-etape p { font-size: 16px; color: var(--text-muted); }
+  .tz-equipe { background: #0F1F18; }
+  .tz-equipe .tz-titre { color: #fff; }
+  .tz-membres { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 28px; margin-top: 40px; }
+  .tz-membre { display: grid; grid-template-columns: 220px minmax(0,1fr); gap: 28px; padding: 28px; border-radius: 28px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.1); }
+  .tz-photo { border-radius: 22px; overflow: hidden; border: 2px solid var(--ochre-light); min-height: 260px; background: var(--forest-mid); }
+  .tz-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
+  .tz-membre-texte { display: flex; flex-direction: column; min-width: 0; }
+  .tz-membre h3 { font-family: var(--font-display); font-weight: 600; font-size: 32px; line-height: 1.1; color: #fff; margin-bottom: 10px; }
+  .tz-fonction { color: var(--ochre-light); font-weight: 600; font-size: 16px; line-height: 1.45; }
+  .tz-base { color: rgba(245,240,230,.55); font-size: 14px; margin: 6px 0 14px; }
+  .tz-membre-texte p:not(.tz-fonction):not(.tz-base) { color: rgba(245,240,230,.82); font-size: 16px; line-height: 1.7; }
+  .tz-lien { margin-top: 16px; color: var(--ochre-light); font-weight: 600; text-decoration: none; }
+  .tz-lien:hover { text-decoration: underline; }
+  .tz-final { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+  .tz-publics { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; }
+  .tz-publics li { padding: 10px 18px; border-radius: 999px; background: #fff; border: 1px solid var(--border); color: var(--forest); font-size: 15px; font-weight: 500; }
+  @media (max-width: 1100px) {
+    .tz-membres { grid-template-columns: minmax(0,1fr); }
+  }
+  @media (max-width: 900px) {
+    .tz-section { padding: 64px 24px; }
+    .tz-histoire, .tz-duo { grid-template-columns: minmax(0,1fr); gap: 28px; }
+    .tz-etapes { grid-template-columns: minmax(0,1fr); }
+  }
+  @media (max-width: 600px) {
+    .tz-section { padding: 52px 18px; }
+    .tz-citation, .tz-carte { padding: 32px 24px; border-radius: 22px; }
+    .tz-membre { grid-template-columns: minmax(0,1fr); padding: 20px; gap: 20px; }
+    .tz-photo { min-height: 0; aspect-ratio: 1; max-width: 280px; }
+    .tz-membre h3 { font-size: 28px; }
+  }
   /* ── RESPONSIVE COMPLET ── */
   /* Barre de navigation : 8 onglets depuis l'ajout de « Territoires » (09/12/2026).
      Le logo ne se tasse plus, les libellés ne passent plus sur deux lignes, et
@@ -1252,21 +1317,36 @@
     <p class="page-intro">Le pôle Territoires d'AKILI ESG aide les collectivités et les entreprises de Côte d'Ivoire, du Mali et d'Afrique à se développer en France, en Belgique, en Italie et au Luxembourg : connaître le terrain, trouver les bons interlocuteurs, nouer des coopérations, ouvrir des marchés.</p>
   </div>
 
-  <div class="story-grid">
-    <div class="story-text">
-      <p class="section-eyebrow">Notre histoire</p>
-      <h2 class="section-title" style="font-size:clamp(28px,3vw,40px)">Né du terrain,<br><em>tourné vers l'Europe.</em></h2>
-      <p>En travaillant chaque jour au contact des territoires ivoiriens, nous avons appris à connaître leurs acteurs, leurs besoins et leurs ressources.</p>
-      <p>Nous avons aussi vu combien les territoires africains restent mal connus en Europe, et combien de collectivités et d'entreprises européennes cherchent un partenaire en Afrique sans savoir à qui s'adresser.</p>
-      <p><strong>Le pôle Territoires est né de ce constat :</strong> mettre ce savoir du terrain au service des territoires, de part et d'autre de la Méditerranée.</p>
+  <section class="tz-section">
+    <div class="tz-histoire">
+      <div class="tz-texte">
+        <p class="tz-sur">Notre histoire</p>
+        <h2 class="tz-titre">Né en Afrique, tourné vers l'Europe</h2>
+        <p>En travaillant chaque jour au contact des territoires ivoiriens, nous avons appris à connaître leurs acteurs, leurs besoins et leurs ressources.</p>
+        <p>Nous avons aussi vu combien les territoires africains restent mal connus en Europe, et combien de collectivités et d'entreprises européennes cherchent un partenaire en Afrique sans savoir à qui s'adresser.</p>
+        <p>Le pôle Territoires est né de ce constat : mettre ce savoir du terrain au service des territoires, de part et d'autre de la Méditerranée.</p>
+      </div>
+      <figure class="tz-citation">
+        <span class="tz-guillemet" aria-hidden="true">“</span>
+        <blockquote>Une région bien connue est une région qui attire. Notre rôle est de faire connaître les atouts des territoires africains, et de les relier à ceux qui, en Europe, peuvent les faire grandir.</blockquote>
+        <figcaption><span class="tz-medaillon" aria-hidden="true">A</span><span><strong>Notre conviction</strong><br>AKILI ESG Territoires</span></figcaption>
+      </figure>
     </div>
-    <div class="story-stats" style="display:flex;flex-direction:column;justify-content:space-between;gap:24px;">
-      <span style="font-family:var(--font-display);font-size:96px;line-height:.6;color:var(--ochre);">“</span>
-      <p style="font-family:var(--font-display);font-size:clamp(22px,2.2vw,30px);line-height:1.35;">Une région bien connue est une région qui attire. Notre rôle est de faire connaître les atouts des territoires africains, et de les relier à ceux qui, en Europe, peuvent les faire grandir.</p>
-      <p style="font-size:13px;color:rgba(245,240,230,0.6);">Notre conviction · <span style="color:var(--ochre-light)">AKILI ESG Territoires</span></p>
+  </section>
+  <section class="tz-section tz-creme">
+    <div class="tz-duo">
+      <div class="tz-carte tz-carte-ocre">
+        <p class="tz-carte-sur">Notre mission</p>
+        <h2>Relier les territoires africains à l'Europe</h2>
+        <p>Connaître le terrain, trouver les bons interlocuteurs, nouer des coopérations et des jumelages, ouvrir des marchés et faire entendre la voix des territoires auprès des décideurs.</p>
+      </div>
+      <div class="tz-carte tz-carte-foret">
+        <p class="tz-carte-sur">Notre vision</p>
+        <h2>Des territoires africains connus, reconnus et partenaires</h2>
+        <p>Une Afrique dont chaque région a sa voix, son récit et sa place dans les échanges avec l'Europe : auprès des collectivités, des entreprises, des investisseurs et de sa diaspora.</p>
+      </div>
     </div>
-  </div>
-
+  </section>
   <div class="services-cards-section">
     <div class="services-cards-header">
       <p class="section-eyebrow">Nos métiers</p>
@@ -1343,29 +1423,55 @@
     </div>
   </div>
 
-  <div class="modules-grid">
-    <div style="padding: 48px 40px 8px; border-bottom: 1px solid var(--border);">
-      <p class="section-eyebrow">Notre méthode</p>
-      <h2 class="section-title" style="font-size: clamp(28px,3vw,40px); margin-bottom: 0;">Comprendre, relier,<br><em>faire entendre.</em></h2>
+  <section class="tz-section">
+    <p class="tz-sur">Notre méthode</p>
+    <h2 class="tz-titre">Comprendre, relier, faire entendre</h2>
+    <div class="tz-etapes">
+      <div class="tz-etape"><span class="tz-num">01</span><span class="tz-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM20 20l-4-4"/></svg></span><h3>Comprendre</h3><p>L'intelligence territoriale : les atouts, les filières, les acteurs et les projets d'un territoire, avant d'y agir.</p></div>
+      <div class="tz-etape"><span class="tz-num">02</span><span class="tz-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 12h6M8 8H7a4 4 0 0 0 0 8h1M16 8h1a4 4 0 0 1 0 8h-1"/></svg></span><h3>Relier</h3><p>La mise en relation des collectivités et des entreprises africaines avec leurs homologues européens : coopération, jumelages, développement commercial.</p></div>
+      <div class="tz-etape"><span class="tz-num">03</span><span class="tz-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l5 4V6L7 10H4ZM16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></span><h3>Faire entendre</h3><p>Les événements institutionnels et la communication institutionnelle, pour porter la voix des territoires auprès des décideurs.</p></div>
     </div>
-    <div class="module-row" style="grid-template-columns:80px 1fr"><div class="module-num-cell"><span class="module-num">01</span></div><div class="module-main"><span class="module-tag">Comprendre</span><p class="module-desc">L'intelligence territoriale : les atouts, les filières, les acteurs et les projets d'un territoire, avant d'y agir.</p></div></div>
-    <div class="module-row" style="grid-template-columns:80px 1fr"><div class="module-num-cell"><span class="module-num">02</span></div><div class="module-main"><span class="module-tag">Relier</span><p class="module-desc">La mise en relation des collectivités et des entreprises africaines avec leurs homologues européens : coopération, jumelages, développement commercial.</p></div></div>
-    <div class="module-row" style="grid-template-columns:80px 1fr"><div class="module-num-cell"><span class="module-num">03</span></div><div class="module-main"><span class="module-tag">Faire entendre</span><p class="module-desc">Les événements institutionnels et la communication institutionnelle.</p></div></div>
-  </div>
-
-  <div class="story-grid">
-    <div class="story-text">
-      <p class="section-eyebrow">Notre vision</p>
-      <h2 class="section-title" style="font-size:clamp(28px,3vw,40px)">Des territoires africains connus, <em>reconnus et partenaires.</em></h2>
-      <p>Une Afrique dont chaque région a sa voix, son récit et sa place dans les échanges avec l'Europe : auprès des collectivités, des entreprises, des investisseurs et de sa diaspora.</p>
+  </section>
+  <section class="tz-section tz-equipe" id="equipe-territoires">
+    <p class="tz-sur">L'équipe</p>
+    <h2 class="tz-titre">Les membres du pôle Territoires</h2>
+    <p class="tz-chapo">Une équipe entre la Côte d'Ivoire et la France, qui connaît le terrain africain et les institutions européennes.</p>
+    <div class="tz-membres">
+      <article class="tz-membre">
+        <div class="tz-photo"><img src="equipe/karamoko-diaby.jpg" alt="Karamoko Diaby" loading="lazy"></div>
+        <div class="tz-membre-texte">
+          <h3>Karamoko Diaby</h3>
+          <p class="tz-fonction">Fondateur · Analyste ESG · Communication institutionnelle</p>
+          <p class="tz-base">France · Côte d'Ivoire</p>
+          <p>Analyste ESG, spécialiste de l'analyse du discours, il conduit au sein d'AKILI ESG les missions d'intelligence territoriale, de développement économique en Europe et de reporting de durabilité. Il est également chargé des événements institutionnels et de la communication institutionnelle. Karamoko est doctorant en sciences de gestion à l'Université Paris 8, où il travaille sur la stratégie et la finance verte : comment les organisations construisent leur légitimité par le discours, et ce qui sépare leurs engagements de leurs pratiques. Il applique la même rigueur à chaque mission. Il a fondé 360Régions, un réseau de médias locaux qui couvre toute la Côte d'Ivoire.</p>
+          <a class="tz-lien" href="https://karamokodiaby.github.io" target="_blank" rel="noopener">Son parcours →</a>
+        </div>
+      </article>
+      <article class="tz-membre">
+        <div class="tz-photo"><img src="equipe/kalifa-toure.jpg" alt="Kalifa Abdoul-Latif Touré" loading="lazy"></div>
+        <div class="tz-membre-texte">
+          <h3>Kalifa Abdoul-Latif Touré</h3>
+          <p class="tz-fonction">Expert juriste · Coopération internationale</p>
+          <p class="tz-base">France</p>
+          <p>Juriste spécialiste du droit de la commande publique et des finances publiques, il conduit au sein d'AKILI ESG les questions de coopération internationale : le cadre juridique des partenariats entre territoires africains et européens. Formateur, il a une conviction : le droit doit être accessible au plus grand nombre.</p>
+          
+        </div>
+      </article>
     </div>
-    <div class="story-text">
-      <p class="section-eyebrow">Pour qui</p>
-      <p>Collectivités africaines · Entreprises des territoires · Collectivités européennes · Institutions : ministères, agences, ambassades, consulats · Bailleurs et ONG.</p>
-      <button class="btn-primary" style="margin-top:8px" onclick="contacterPole('Territoires')">Parlons de votre territoire →</button>
+  </section>
+  <section class="tz-section tz-creme">
+    <div class="tz-final">
+      <div>
+        <p class="tz-sur">Pour qui</p>
+        <h2 class="tz-titre">Vous êtes…</h2>
+        <ul class="tz-publics">
+          <li>Collectivités africaines</li><li>Entreprises des territoires</li><li>Collectivités européennes</li>
+          <li>Ministères, agences, ambassades, consulats</li><li>Bailleurs et ONG</li>
+        </ul>
+      </div>
+      <button class="btn-primary" onclick="contacterPole('Territoires')">Parlons de votre territoire →</button>
     </div>
-  </div>
-
+  </section>
   <footer>
     <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left:8px">L'intelligence au service des territoires et de la durabilité</span></div>
     <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Reporting</a></li><li><a onclick="showPage('territoires')">Territoires</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
