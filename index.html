@@ -358,20 +358,51 @@
   .nav-mobile-cta { margin-top: 12px; font-family: var(--font-body); font-size: 13px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--cream); background: var(--ochre); border: none; padding: 14px 24px; border-radius: 2px; cursor: pointer; text-align: center; width: 100%; }
 
   /* Services des deux pôles dans le premier écran (09/12/2026). */
-  .hero-services { background: var(--cream); border: 1px solid var(--border); border-radius: 6px; padding: 24px 28px; }
-  .hs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 32px; }
-  .hs-pole { font-family: var(--font-display); font-size: 22px; font-weight: 500; color: var(--forest); line-height: 1.2; }
-  .hs-pour { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); margin: 2px 0 10px; }
-  .hs-list { list-style: none; }
-  .hs-list button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 12px; text-align: left; font-family: var(--font-body); font-size: 13.5px; font-weight: 400; line-height: 1.35; color: var(--forest); background: none; border: 0; border-bottom: 1px solid var(--border); padding: 6px 0; cursor: pointer; }
-  .hs-list button span { color: var(--ochre); opacity: 0; transition: opacity .2s, transform .2s; }
-  .hs-list button:hover { color: var(--ochre); }
-  .hs-list button:hover span, .hs-list button:focus-visible span { opacity: 1; transform: translateX(3px); }
-  .hero-right { justify-content: flex-start; padding-top: 48px; gap: 24px; }
+  .hero-services { display: flex; flex-direction: column; gap: 14px; }
+  .hs-label { font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--ochre); }
+  .hs-card { border-radius: 8px; padding: 22px 24px 24px; }
+  .hs-card.reporting { background: var(--forest); color: var(--cream); box-shadow: 0 18px 40px rgba(27,50,40,0.18); }
+  .hs-card.territoires { background: var(--cream); border: 1px solid var(--border); border-top: 3px solid var(--ochre); }
+  .hs-head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+  .hs-head > div { flex: 1; min-width: 0; }
+  .hs-num { flex-shrink: 0; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-family: var(--font-display); font-size: 17px; color: var(--ochre-light); border: 1px solid rgba(200,133,58,0.55); }
+  .territoires .hs-num { color: var(--ochre); }
+  .hs-pole { font-family: var(--font-display); font-size: 24px; font-weight: 500; line-height: 1.1; color: inherit; }
+  .territoires .hs-pole { color: var(--forest); }
+  .hs-pour { font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; margin-top: 4px; color: rgba(245,240,230,0.55); }
+  .territoires .hs-pour { color: var(--text-muted); }
+  .hs-voir { flex-shrink: 0; font-family: var(--font-body); font-size: 11px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; background: none; border: 0; padding: 6px 0; cursor: pointer; color: var(--ochre-light); white-space: nowrap; }
+  .territoires .hs-voir { color: var(--ochre); }
+  .hs-voir span { display: inline-block; transition: transform .2s; }
+  .hs-voir:hover span { transform: translateX(3px); }
+  .hs-items { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .hs-items button { width: 100%; height: 100%; display: flex; align-items: center; gap: 12px; text-align: left; font-family: var(--font-body); font-size: 13.5px; font-weight: 400; line-height: 1.3; padding: 10px 12px; border-radius: 6px; cursor: pointer; transition: background .2s, border-color .2s, transform .2s; }
+  .reporting .hs-items button { color: var(--cream); background: rgba(245,240,230,0.05); border: 1px solid rgba(245,240,230,0.1); }
+  .reporting .hs-items button:hover, .reporting .hs-items button:focus-visible { background: rgba(200,133,58,0.16); border-color: rgba(224,165,92,0.6); transform: translateY(-1px); }
+  .territoires .hs-items button { color: var(--forest); background: var(--cream-dark); border: 1px solid transparent; }
+  .territoires .hs-items button:hover, .territoires .hs-items button:focus-visible { background: #fff; border-color: rgba(200,133,58,0.5); transform: translateY(-1px); }
+  .hs-ico { flex-shrink: 0; width: 30px; height: 30px; border-radius: 7px; display: grid; place-items: center; }
+  .reporting .hs-ico { background: rgba(200,133,58,0.18); color: var(--ochre-light); }
+  .territoires .hs-ico { background: rgba(200,133,58,0.14); color: var(--ochre); }
+  .hs-ico svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .hs-txt { min-width: 0; overflow-wrap: anywhere; }
+  .hs-items li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .hs-txt small { display: block; font-size: 10.5px; letter-spacing: .03em; opacity: .65; margin-top: 2px; }
+  .hero-right { justify-content: flex-start; padding-top: 40px; gap: 24px; }
+  /* Les colonnes de l'en-tête ne doivent jamais imposer leur largeur minimale (débordement sur téléphone). */
+  .hero-left, .hero-right { min-width: 0; }
   .hero-right .radf-card { padding: 32px 40px; }
   .hero-right .radf-score-row { margin-top: 24px; }
   .hero-right .score-cell { padding: 18px 14px; }
-  @media (max-width: 600px) { .hero-services { padding: 24px 20px; } .hs-grid { grid-template-columns: 1fr; } }
+  /* Très petits écrans : le bouton Connexion passe dans le menu (sinon la barre déborde). */
+  .mnav-connexion { display: none !important; text-decoration: none; }
+  @media (max-width: 400px) { .nav-connexion { display: none !important; } .mnav-connexion { display: block !important; } }
+  @media (max-width: 600px) {
+    .hs-card { padding: 18px 16px 20px; }
+    .hs-head { flex-wrap: wrap; }
+    .hs-voir { order: 3; width: 100%; text-align: left; padding: 0 0 0 54px; }
+    .hs-items { grid-template-columns: 1fr; }
+  }
   /* ── RESPONSIVE COMPLET ── */
   /* Barre de navigation : 8 onglets depuis l'ajout de « Territoires » (09/12/2026).
      Le logo ne se tasse plus, les libellés ne passent plus sur deux lignes, et
@@ -799,6 +830,7 @@
   <a onclick="showPage('blog');closeMobileMenu()" id="mnav-blog">Blog</a>
   <a onclick="showPage('simulateur');closeMobileMenu()" id="mnav-simulateur">Simulateur</a>
   <a onclick="showPage('contact');closeMobileMenu()" id="mnav-contact">Contact</a>
+  <a href="#" class="mnav-connexion" onclick="openSaas('/login');closeMobileMenu();return false;">Connexion à la plateforme</a>
   <button class="nav-mobile-cta" onclick="showPage('demo');closeMobileMenu()">Demander une démo →</button>
 </div>
 
@@ -826,19 +858,23 @@
     <div class="hero-right">
       <!-- Tous les services des deux pôles, visibles dès le premier écran (09/12/2026). -->
       <div class="hero-services" role="navigation" aria-label="Nos services">
-        <p class="radf-label" style="color:var(--ochre);margin-bottom:14px">Nos services</p>
-        <div class="hs-grid">
-          <div>
-            <p class="hs-pole">AKILI ESG Reporting</p>
-            <p class="hs-pour">Entreprises · ETI et PME</p>
-            <ul class="hs-list"><li><button type="button" onclick="showPage('services')">Rapport de durabilité (CSRD, VSME, Note 35 OHADA)<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Bilan carbone<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Accompagnement EcoVadis<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Stratégie RSE<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Audit et score RADF<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Veille réglementaire<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Formation des équipes<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('demo')">Plateforme de reporting<span aria-hidden="true">→</span></button></li></ul>
-          </div>
-          <div>
-            <p class="hs-pole">AKILI ESG Territoires</p>
-            <p class="hs-pour">Collectivités · institutions</p>
-            <ul class="hs-list"><li><button type="button" onclick="showPage('territoires')">Intelligence territoriale<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('territoires')">Développement économique en Europe<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('territoires')">Coopération et jumelages<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('territoires')">Événements institutionnels<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('territoires')">Communication institutionnelle<span aria-hidden="true">→</span></button></li></ul>
-          </div>
-        </div>
+        <p class="hs-label">Nos services</p>
+        <section class="hs-card reporting" aria-labelledby="hs-reporting">
+          <header class="hs-head">
+            <span class="hs-num" aria-hidden="true">01</span>
+            <div><h3 class="hs-pole" id="hs-reporting">AKILI ESG Reporting</h3><p class="hs-pour">Entreprises · ETI et PME</p></div>
+            <button type="button" class="hs-voir" onclick="showPage('services')">Voir le pôle <span aria-hidden="true">→</span></button>
+          </header>
+          <ul class="hs-items"><li><button type="button" onclick="showPage('services')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></svg></span><span class="hs-txt">Rapport de durabilité<small>CSRD · VSME · Note 35 OHADA</small></span></button></li><li><button type="button" onclick="showPage('services')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15M5 19l7-7"/></svg></span><span class="hs-txt">Bilan carbone</span></button></li><li><button type="button" onclick="showPage('services')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 15a5 5 0 1 0 0-10 5 5 0 0 0 0 10ZM9 14l-2 7 5-3 5 3-2-7"/></svg></span><span class="hs-txt">Accompagnement EcoVadis</span></button></li><li><button type="button" onclick="showPage('services')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg></span><span class="hs-txt">Stratégie RSE</span></button></li><li><button type="button" onclick="showPage('services')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM21 21l-5-5M8 11l2 2 4-4"/></svg></span><span class="hs-txt">Audit et score RADF</span></button></li><li><button type="button" onclick="showPage('services')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg></span><span class="hs-txt">Veille réglementaire</span></button></li><li><button type="button" onclick="showPage('services')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/></svg></span><span class="hs-txt">Formation des équipes</span></button></li><li><button type="button" onclick="showPage('demo')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h18v12H3zM8 20h8M12 16v4M7 12l3-3 3 2 4-4"/></svg></span><span class="hs-txt">Plateforme de reporting</span></button></li></ul>
+        </section>
+        <section class="hs-card territoires" aria-labelledby="hs-territoires">
+          <header class="hs-head">
+            <span class="hs-num" aria-hidden="true">02</span>
+            <div><h3 class="hs-pole" id="hs-territoires">AKILI ESG Territoires</h3><p class="hs-pour">Collectivités · institutions</p></div>
+            <button type="button" class="hs-voir" onclick="showPage('territoires')">Voir le pôle <span aria-hidden="true">→</span></button>
+          </header>
+          <ul class="hs-items"><li><button type="button" onclick="showPage('territoires')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21ZM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/></svg></span><span class="hs-txt">Intelligence territoriale</span></button></li><li><button type="button" onclick="showPage('territoires')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19h16M7 16v-5M12 16V7M17 16v-8"/></svg></span><span class="hs-txt">Développement économique en Europe</span></button></li><li><button type="button" onclick="showPage('territoires')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.6 0l3-3a4 4 0 0 0-5.6-5.6l-1 1M14 10a4 4 0 0 0-5.6 0l-3 3a4 4 0 0 0 5.6 5.6l1-1"/></svg></span><span class="hs-txt">Coopération et jumelages</span></button></li><li><button type="button" onclick="showPage('territoires')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M9 3v5M15 3v5"/></svg></span><span class="hs-txt">Événements institutionnels</span></button></li><li><button type="button" onclick="showPage('territoires')"><span class="hs-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l6 4V6L7 10H4ZM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></span><span class="hs-txt">Communication institutionnelle</span></button></li></ul>
+        </section>
       </div>
       <div class="radf-card">
         <p class="radf-label">Notre indice propriétaire</p>
