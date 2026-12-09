@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AKILI ESG — L'intelligence au service de la durabilité</title>
+<title>AKILI ESG · L'intelligence au service des territoires et du développement durable</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231B3228'/%3E%3Ctext x='16' y='23' font-family='Georgia%2C serif' font-size='20' font-weight='400' fill='%23C8853A' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
-<meta name="description" content="AKILI ESG accompagne les ETI et PME d'Afrique de l'Ouest dans la production de leurs rapports ESG — CSRD, Note 35 OHADA, VSME. Indice RADF exclusif. Abidjan, Côte d'Ivoire.">
+<meta name="description" content="AKILI ESG : reporting de durabilité pour les ETI et PME d'Afrique de l'Ouest (CSRD, Note 35 OHADA, VSME, indice RADF) et accompagnement des territoires entre l'Afrique et l'Europe. Abidjan, Côte d'Ivoire.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -357,7 +357,39 @@
   .nav-mobile-menu a.active, .nav-mobile-menu a:hover { color: var(--forest); }
   .nav-mobile-cta { margin-top: 12px; font-family: var(--font-body); font-size: 13px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--cream); background: var(--ochre); border: none; padding: 14px 24px; border-radius: 2px; cursor: pointer; text-align: center; width: 100%; }
 
+  /* Services des deux pôles dans le premier écran (09/12/2026). */
+  .hero-services { background: var(--cream); border: 1px solid var(--border); border-radius: 6px; padding: 24px 28px; }
+  .hs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 32px; }
+  .hs-pole { font-family: var(--font-display); font-size: 22px; font-weight: 500; color: var(--forest); line-height: 1.2; }
+  .hs-pour { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); margin: 2px 0 10px; }
+  .hs-list { list-style: none; }
+  .hs-list button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 12px; text-align: left; font-family: var(--font-body); font-size: 13.5px; font-weight: 400; line-height: 1.35; color: var(--forest); background: none; border: 0; border-bottom: 1px solid var(--border); padding: 6px 0; cursor: pointer; }
+  .hs-list button span { color: var(--ochre); opacity: 0; transition: opacity .2s, transform .2s; }
+  .hs-list button:hover { color: var(--ochre); }
+  .hs-list button:hover span, .hs-list button:focus-visible span { opacity: 1; transform: translateX(3px); }
+  .hero-right { justify-content: flex-start; padding-top: 48px; gap: 24px; }
+  .hero-right .radf-card { padding: 32px 40px; }
+  .hero-right .radf-score-row { margin-top: 24px; }
+  .hero-right .score-cell { padding: 18px 14px; }
+  @media (max-width: 600px) { .hero-services { padding: 24px 20px; } .hs-grid { grid-template-columns: 1fr; } }
   /* ── RESPONSIVE COMPLET ── */
+  /* Barre de navigation : 8 onglets depuis l'ajout de « Territoires » (09/12/2026).
+     Le logo ne se tasse plus, les libellés ne passent plus sur deux lignes, et
+     sous 1440 px les onglets passent dans le menu (les boutons restent visibles). */
+  .nav-logo { flex-shrink: 0; }
+  .nav-slogan { max-width: 250px; }
+  .nav-links a { white-space: nowrap; }
+  .nav-demo-btn, .nav-cta { white-space: nowrap; }
+  @media (max-width: 1680px) {
+    nav { padding: 0 32px; }
+    .nav-links { gap: 22px; }
+    .nav-links a { font-size: 12px; }
+  }
+  @media (max-width: 1439px) {
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+  }
+  @media (max-width: 600px) { .nav-slogan { max-width: 175px; font-size: 7px; } }
   @media (max-width: 1100px) {
     .nav-links { gap: 20px; }
     .nav-links a { font-size: 12px; }
@@ -648,7 +680,7 @@
     .platform-cards { grid-template-columns: 1fr; }
     .db-cards-grid { grid-template-columns: 1fr; }
   }
-  /* ── SECTION COMMENT ÇA MARCHE (4 ÉTAPES — palette AKILI : forest + ochre) ── */
+  /* ── SECTION COMMENT ÇA MARCHE (4 ÉTAPES : palette AKILI : forest + ochre) ── */
   .process-section { background: var(--forest); padding: 0; border-top: none; }
   .process-header { text-align: center; padding: 80px 64px 56px; }
   .process-header .section-eyebrow { color: var(--ochre); }
@@ -674,7 +706,7 @@
     .process-step-num { font-size: 120px; }
   }
 
-  /* ── SECTION PERTES SPLIT (problème / solution) — porté d'AKILI ── */
+  /* ── SECTION PERTES SPLIT (problème / solution) : porté d'AKILI ── */
   .pertes-split { background: var(--forest); padding: 96px 64px; }
   .pertes-split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
   .pertes-split-left h2 { font-family: var(--font-display); font-size: clamp(28px, 3vw, 42px); font-weight: 300; color: var(--cream); line-height: 1.15; margin-bottom: 12px; }
@@ -702,7 +734,7 @@
     .pertes-solution-card { position: static; padding: 36px 28px; }
   }
 
-  /* ── CARTES SERVICES (page services — 3 cartes Bilan / EcoVadis / Stratégie) ── */
+  /* ── CARTES SERVICES (page services : 3 cartes Bilan / EcoVadis / Stratégie) ── */
   .services-cards-section { padding: 80px 64px; background: var(--cream-dark); border-bottom: 1px solid var(--border); }
   .services-cards-header { text-align: center; margin-bottom: 56px; }
   .services-cards-header h2 { font-family: var(--font-display); font-size: clamp(28px,3vw,44px); font-weight: 300; color: var(--forest); margin-bottom: 10px; }
@@ -735,11 +767,12 @@
 <nav id="navbar">
   <div class="nav-logo" onclick="showPage('home')">
     <div class="nav-logo-top"><span class="brand-mark">A</span><span>AKILI ESG</span></div>
-    <span class="nav-slogan">L'intelligence au service de la durabilité</span>
+    <span class="nav-slogan">L'intelligence au service des territoires et du développement durable</span>
   </div>
   <ul class="nav-links">
     <li><a onclick="showPage('home')" id="nav-home" class="active">Accueil</a></li>
-    <li><a onclick="showPage('services')" id="nav-services">Services</a></li>
+    <li><a onclick="showPage('services')" id="nav-services">Reporting</a></li>
+    <li><a onclick="showPage('territoires')" id="nav-territoires">Territoires</a></li>
     <li><a onclick="showPage('histoire')" id="nav-histoire">Notre histoire</a></li>
     <li><a onclick="showPage('equipe')" id="nav-equipe">L'équipe</a></li>
     <li><a onclick="showPage('blog')" id="nav-blog">Blog</a></li>
@@ -759,7 +792,8 @@
 <!-- MENU MOBILE -->
 <div class="nav-mobile-menu" id="mobile-menu">
   <a onclick="showPage('home');closeMobileMenu()" id="mnav-home" class="active">Accueil</a>
-  <a onclick="showPage('services');closeMobileMenu()" id="mnav-services">Services</a>
+  <a onclick="showPage('services');closeMobileMenu()" id="mnav-services">Reporting</a>
+  <a onclick="showPage('territoires');closeMobileMenu()" id="mnav-territoires">Territoires</a>
   <a onclick="showPage('histoire');closeMobileMenu()" id="mnav-histoire">Notre histoire</a>
   <a onclick="showPage('equipe');closeMobileMenu()" id="mnav-equipe">L'équipe</a>
   <a onclick="showPage('blog');closeMobileMenu()" id="mnav-blog">Blog</a>
@@ -778,9 +812,9 @@
   <div class="hero">
     <div class="hero-left">
       <div>
-        <p class="hero-eyebrow">Conseil en reporting de durabilité · Abidjan</p>
+        <p class="hero-eyebrow">Reporting de durabilité et territoires · Abidjan</p>
         <h1 class="hero-title">Votre démarche ESG,<br><em>mesurée et racontée.</em></h1>
-        <p class="hero-tagline">En Afrique de l'Ouest, nous transformons vos engagements RSE – stratégie sur mesure, EcoVadis, Note 35 OHADA, bilan carbone, indice RADF – en un récit sourcé et en leviers de croissance durable pour convaincre financeurs, clients et partenaires.</p>
+        <p class="hero-tagline">En Afrique de l'Ouest, nous transformons vos engagements RSE (stratégie sur mesure, EcoVadis, Note 35 OHADA, bilan carbone, indice RADF) en un récit sourcé et en leviers de croissance durable pour convaincre financeurs, clients et partenaires.</p>
         
         <div class="hero-ctas">
           <button class="btn-primary" onclick="showPage('simulateur')">Démarrer mon diagnostic gratuit →</button>
@@ -790,6 +824,22 @@
       <p class="hero-stat">Abidjan · Côte d'Ivoire · Zone OHADA</p>
     </div>
     <div class="hero-right">
+      <!-- Tous les services des deux pôles, visibles dès le premier écran (09/12/2026). -->
+      <div class="hero-services" role="navigation" aria-label="Nos services">
+        <p class="radf-label" style="color:var(--ochre);margin-bottom:14px">Nos services</p>
+        <div class="hs-grid">
+          <div>
+            <p class="hs-pole">AKILI ESG Reporting</p>
+            <p class="hs-pour">Entreprises · ETI et PME</p>
+            <ul class="hs-list"><li><button type="button" onclick="showPage('services')">Rapport de durabilité (CSRD, VSME, Note 35 OHADA)<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Bilan carbone<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Accompagnement EcoVadis<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Stratégie RSE<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Audit et score RADF<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Veille réglementaire<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('services')">Formation des équipes<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('demo')">Plateforme de reporting<span aria-hidden="true">→</span></button></li></ul>
+          </div>
+          <div>
+            <p class="hs-pole">AKILI ESG Territoires</p>
+            <p class="hs-pour">Collectivités · institutions</p>
+            <ul class="hs-list"><li><button type="button" onclick="showPage('territoires')">Intelligence territoriale<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('territoires')">Développement économique en Europe<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('territoires')">Coopération et jumelages<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('territoires')">Événements institutionnels<span aria-hidden="true">→</span></button></li><li><button type="button" onclick="showPage('territoires')">Communication institutionnelle<span aria-hidden="true">→</span></button></li></ul>
+          </div>
+        </div>
+      </div>
       <div class="radf-card">
         <p class="radf-label">Notre indice propriétaire</p>
         <h2 class="radf-title">Indice RADF<br>Cohérence discours‑pratiques</h2>
@@ -825,7 +875,7 @@
   </div>
 
 
-<!-- ═══ PERTES SPLIT — PROBLÈME / SOLUTION ═══ -->
+<!-- ═══ PERTES SPLIT : PROBLÈME / SOLUTION ═══ -->
   <div class="pertes-split" id="pertes">
     <div class="pertes-split-grid">
 
@@ -833,7 +883,7 @@
       <div class="pertes-split-left">
         <p class="section-eyebrow" style="color:var(--ochre)">Pourquoi c'est urgent</p>
         <h2>Pourquoi la RSE est devenue <em>indispensable</em> pour votre entreprise</h2>
-        <p class="pertes-split-intro">Sans stratégie ESG structurée, ce ne sont pas des contraintes réglementaires que vous subissez — ce sont des opportunités concrètes que vous perdez, dès aujourd'hui.</p>
+        <p class="pertes-split-intro">Sans stratégie ESG structurée, ce ne sont pas des contraintes réglementaires que vous subissez : ce sont des opportunités concrètes que vous perdez, dès aujourd'hui.</p>
         <div class="pertes-list">
           <div class="pertes-list-item">
             <div class="pertes-list-icon">🏦</div>
@@ -847,7 +897,7 @@
             <div class="pertes-list-icon">🤝</div>
             <div class="pertes-list-body">
               <p class="pertes-list-title">Contrats avec vos donneurs d'ordre européens</p>
-              <p class="pertes-list-desc">Vos clients européens soumis à la CSRD collectent des données ESG sur toute leur chaîne de valeur — y compris leurs sous-traitants ivoiriens.</p>
+              <p class="pertes-list-desc">Vos clients européens soumis à la CSRD collectent des données ESG sur toute leur chaîne de valeur, y compris leurs sous-traitants ivoiriens.</p>
               <span class="pertes-list-badge">CSRD · Chaîne de valeur</span>
             </div>
           </div>
@@ -874,7 +924,7 @@
       <div class="pertes-solution-card">
         <p class="pertes-solution-eyebrow">La solution</p>
         <h3 class="pertes-solution-title">AKILI ESG : votre partenaire stratégique en reporting de durabilité</h3>
-        <p class="pertes-solution-sub">Structurez votre démarche ESG pour sécuriser vos financements, vos appels d'offres et votre réputation — avec un outil conçu pour l'Afrique de l'Ouest.</p>
+        <p class="pertes-solution-sub">Structurez votre démarche ESG pour sécuriser vos financements, vos appels d'offres et votre réputation, avec un outil conçu pour l'Afrique de l'Ouest.</p>
 
         <div class="pertes-solution-checks">
           <div class="pertes-check-item">
@@ -887,7 +937,7 @@
           </div>
           <div class="pertes-check-item">
             <div class="pertes-check-icon">✓</div>
-            <span class="pertes-check-text">Indice RADF exclusif — score de cohérence discours / preuves</span>
+            <span class="pertes-check-text">Indice RADF exclusif : score de cohérence discours / preuves</span>
           </div>
           <div class="pertes-check-item">
             <div class="pertes-check-icon">✓</div>
@@ -907,7 +957,7 @@
   </div>
 
 
-<!-- ═══ COMMENT ÇA MARCHE — 4 ÉTAPES ═══ -->
+<!-- ═══ COMMENT ÇA MARCHE : 4 ÉTAPES ═══ -->
 <div class="process-section">
   <div class="process-header">
     <p class="section-eyebrow">Notre processus</p>
@@ -917,7 +967,7 @@
   <div class="process-steps">
     <div class="process-step">
       <div>
-        <span class="process-step-tag">01 — Porte d'entrée</span>
+        <span class="process-step-tag">01 · Porte d'entrée</span>
         <h3 class="process-step-title">Diagnostic &amp;<br>double matérialité</h3>
         <p class="process-step-desc">Cartographie complète de vos enjeux ESG selon les ESRS et la Note 35 OHADA. Identification des sujets prioritaires. Score RADF initial.</p>
       </div>
@@ -925,7 +975,7 @@
     </div>
     <div class="process-step">
       <div>
-        <span class="process-step-tag">02 — Fond</span>
+        <span class="process-step-tag">02 · Fond</span>
         <h3 class="process-step-title">Collecte &amp;<br>structuration des données</h3>
         <p class="process-step-desc">Plan de collecte, interviews internes, nettoyage des données brutes. Campagnes multi-contributeurs pilotées depuis AKILI ESG.</p>
       </div>
@@ -933,7 +983,7 @@
     </div>
     <div class="process-step">
       <div>
-        <span class="process-step-tag">03 — Différenciant RADF</span>
+        <span class="process-step-tag">03 · Différenciant RADF</span>
         <h3 class="process-step-title">Rédaction &amp;<br>validation RADF</h3>
         <p class="process-step-desc">Rédaction complète avec application de l'indice RADF à chaque section. Score par chapitre, recommandations avant publication.</p>
       </div>
@@ -941,7 +991,7 @@
     </div>
     <div class="process-step">
       <div>
-        <span class="process-step-tag">04 — Livrable final</span>
+        <span class="process-step-tag">04 · Livrable final</span>
         <h3 class="process-step-title">Design &amp;<br>publication</h3>
         <p class="process-step-desc">Mise en page professionnelle, infographies de données, export PDF HD. Option bilingue FR/EN. Rapport défendable devant tout auditeur.</p>
       </div>
@@ -954,10 +1004,10 @@
   </div>
 </div>
 
-  <!-- ═══ AKILI ESG — MODULE CLIMAT (aperçu plateforme) ═══ -->
+  <!-- ═══ AKILI ESG · MODULE CLIMAT (aperçu plateforme) ═══ -->
   <div class="platform-preview">
     <div class="platform-preview-header">
-      <p class="section-eyebrow">AKILI ESG — Module Climat</p>
+      <p class="section-eyebrow">AKILI ESG · Module Climat</p>
       <h2>Pilotez vos indicateurs climat,<br>du bilan à la preuve.</h2>
       <p>Suivez vos émissions, comparez vos trajectoires et transformez vos données carbone en décisions lisibles pour vos équipes, vos financeurs et vos auditeurs.</p>
       <div class="platform-proof-pills">
@@ -982,8 +1032,8 @@
     <div class="about-left">
       <p class="section-eyebrow">Notre approche</p>
       <h2 class="section-title">Le reporting,<br><em>comme outil de pilotage</em><br>et de preuve.</h2>
-      <p class="body-text">La rigueur réglementaire sans la lisibilité ne convainc personne. La communication sans les preuves ne résiste à aucun audit. AKILI ESG réunit les deux — pour les entreprises qui opèrent entre Abidjan et les marchés internationaux.</p>
-      <p class="body-text">Notre approche associe rigueur réglementaire, narration stratégique et mesure de la cohérence via l'indice RADF — pour évaluer précisément l'écart entre ce que votre entreprise déclare et ce qu'elle démontre réellement.</p>
+      <p class="body-text">La rigueur réglementaire sans la lisibilité ne convainc personne. La communication sans les preuves ne résiste à aucun audit. AKILI ESG réunit les deux, pour les entreprises qui opèrent entre Abidjan et les marchés internationaux.</p>
+      <p class="body-text">Notre approche associe rigueur réglementaire, narration stratégique et mesure de la cohérence via l'indice RADF, pour évaluer précisément l'écart entre ce que votre entreprise déclare et ce qu'elle démontre réellement.</p>
       <button class="btn-primary" onclick="showPage('services')" style="margin-top:16px">Voir nos services</button>
     </div>
     <div class="about-right">
@@ -992,7 +1042,7 @@
         <div class="diff-item"><span class="diff-num">01</span><div><p class="diff-title">L'indice RADF, exclusif</p><p class="diff-desc">Le seul cabinet en Afrique de l'Ouest à proposer une mesure propriétaire de la cohérence discours-pratiques, chapitre par chapitre.</p></div></div>
         <div class="diff-item"><span class="diff-num">02</span><div><p class="diff-title">Ancrage OHADA + CSRD</p><p class="diff-desc">Nous maîtrisons les deux référentiels : la Note 35 OHADA pour les entreprises locales, la CSRD/ESRS pour les filiales de groupes européens.</p></div></div>
         <div class="diff-item"><span class="diff-num">03</span><div><p class="diff-title">PME et ETI, pas les seuls grands groupes</p><p class="diff-desc">Nous avons conçu des offres adaptées aux ressources et contraintes des entreprises de moins de 500 salariés.</p></div></div>
-        <div class="diff-item"><span class="diff-num">04</span><div><p class="diff-title">Production complète, bout en bout</p><p class="diff-desc">Du diagnostic à la publication — rédaction, design éditorial, mise en page — sans sous-traiter la vision stratégique.</p></div></div>
+        <div class="diff-item"><span class="diff-num">04</span><div><p class="diff-title">Production complète, bout en bout</p><p class="diff-desc">Du diagnostic à la publication (rédaction, design éditorial, mise en page), sans sous-traiter la vision stratégique.</p></div></div>
       </div>
     </div>
   </div>
@@ -1002,9 +1052,9 @@
     <p class="section-eyebrow">Ils nous font confiance</p>
     <h2 class="section-title">Ce que disent<br><em>nos clients.</em></h2>
     <div class="testimonials-grid">
-      <div class="testi-card"><div class="testi-quote-mark">"</div><p class="testi-text">AKILI ESG nous a permis de structurer notre premier rapport VSME en moins de trois mois. Le score RADF nous a donné une vision claire de ce que nos partenaires financiers allaient retenir — et des points à corriger avant publication.</p><div class="testi-separator"></div><div class="testi-author"><span class="testi-name">Adjoua M. Kouassi</span><span class="testi-company">Directrice RSE · PME agroalimentaire, Abidjan</span><div class="testi-score"><span class="testi-radf">RADF Score : B+</span></div></div></div>
+      <div class="testi-card"><div class="testi-quote-mark">"</div><p class="testi-text">AKILI ESG nous a permis de structurer notre premier rapport VSME en moins de trois mois. Le score RADF nous a donné une vision claire de ce que nos partenaires financiers allaient retenir, et des points à corriger avant publication.</p><div class="testi-separator"></div><div class="testi-author"><span class="testi-name">Adjoua M. Kouassi</span><span class="testi-company">Directrice RSE · PME agroalimentaire, Abidjan</span><div class="testi-score"><span class="testi-radf">RADF Score : B+</span></div></div></div>
       <div class="testi-card"><div class="testi-quote-mark">"</div><p class="testi-text">La rigueur méthodologique de Karamoko est rare sur le marché ivoirien. Nous avons utilisé le rapport produit directement dans notre dossier de levée de fonds auprès d'un investisseur institutionnel européen. Résultat : zéro question sur le volet ESG.</p><div class="testi-separator"></div><div class="testi-author"><span class="testi-name">Ibrahim Sangaré</span><span class="testi-company">Directeur Financier · ETI industrielle, zone UEMOA</span><div class="testi-score"><span class="testi-radf">RADF Score : A</span></div></div></div>
-      <div class="testi-card"><div class="testi-quote-mark">"</div><p class="testi-text">La veille réglementaire mensuelle nous fait économiser des heures de travail. Elle est devenue notre référence interne sur la CSRD et la Note 35 OHADA — bien plus fiable que ce que nous trouvions ailleurs sur le marché.</p><div class="testi-separator"></div><div class="testi-author"><span class="testi-name">Marie-Claire Brou</span><span class="testi-company">Responsable RSE · Filiale d'un groupe français, Abidjan</span><div class="testi-score"><span class="testi-radf">Abonnement Veille</span></div></div></div>
+      <div class="testi-card"><div class="testi-quote-mark">"</div><p class="testi-text">La veille réglementaire mensuelle nous fait économiser des heures de travail. Elle est devenue notre référence interne sur la CSRD et la Note 35 OHADA : bien plus fiable que ce que nous trouvions ailleurs sur le marché.</p><div class="testi-separator"></div><div class="testi-author"><span class="testi-name">Marie-Claire Brou</span><span class="testi-company">Responsable RSE · Filiale d'un groupe français, Abidjan</span><div class="testi-score"><span class="testi-radf">Abonnement Veille</span></div></div></div>
     </div>
   </div>
 
@@ -1022,8 +1072,8 @@
 
 
   <footer>
-    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left: 8px;">L'intelligence au service de la durabilité</span></div>
-    <ul class="footer-links"><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('histoire')">Notre histoire</a></li><li><a onclick="showPage('equipe')">Équipe</a></li><li><a onclick="showPage('contact')">Contact</a></li><li><a onclick="showPage('simulateur')">Simulateur</a></li></ul>
+    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left: 8px;">L'intelligence au service des territoires et du développement durable</span></div>
+    <ul class="footer-links"><li><a onclick="showPage('services')">Reporting</a></li><li><a onclick="showPage('territoires')">Territoires</a></li><li><a onclick="showPage('histoire')">Notre histoire</a></li><li><a onclick="showPage('equipe')">Équipe</a></li><li><a onclick="showPage('contact')">Contact</a></li><li><a onclick="showPage('simulateur')">Simulateur</a></li></ul>
     <p class="footer-legal">© 2025 AKILI ESG · Abidjan, Côte d'Ivoire</p>
   </footer>
 </div>
@@ -1040,10 +1090,10 @@
 <div id="page-services" class="page">
   <div class="services-hero">
     <div>
-      <p class="section-eyebrow">Nos services</p>
+      <p class="section-eyebrow">AKILI ESG Reporting</p>
       <h1 class="page-title">Nos expertises<br>à votre service.</h1>
     </div>
-    <p class="page-intro">Trois services complémentaires, conçus pour les PME et ETI d'Afrique de l'Ouest. Chacun répond à un besoin précis — de la mesure carbone à la stratégie RSE globale, en passant par la préparation aux évaluations EcoVadis.</p>
+    <p class="page-intro">Trois services complémentaires, conçus pour les PME et ETI d'Afrique de l'Ouest. Chacun répond à un besoin précis : de la mesure carbone à la stratégie RSE globale, en passant par la préparation aux évaluations EcoVadis.</p>
   </div>
 
   <!-- ═══ 3 CARTES SERVICES ═══ -->
@@ -1051,11 +1101,11 @@
     <div class="services-cards-header">
       <p class="section-eyebrow">Ce que nous faisons</p>
       <h2>Des solutions complètes pour répondre<br>à tous vos enjeux RSE.</h2>
-      <p>Transformez vos contraintes réglementaires en opportunités concrètes — avec une approche 100 % pragmatique, ancrée en Afrique de l'Ouest.</p>
+      <p>Transformez vos contraintes réglementaires en opportunités concrètes, avec une approche 100 % pragmatique, ancrée en Afrique de l'Ouest.</p>
     </div>
     <div class="services-cards-grid">
 
-      <!-- Carte 1 — Bilan Carbone -->
+      <!-- Carte 1 : Bilan Carbone -->
       <div class="service-card">
         <div class="service-card-icon green">🌿</div>
         <h3 class="service-card-title">Bilan Carbone</h3>
@@ -1068,7 +1118,7 @@
         <button class="service-card-cta" onclick="showPage('contact')">Nous contacter →</button>
       </div>
 
-      <!-- Carte 2 — EcoVadis (badge Expertise phare) -->
+      <!-- Carte 2 : EcoVadis (badge Expertise phare) -->
       <div class="service-card">
         <span class="service-card-badge">Expertise phare</span>
         <div class="service-card-icon ochre">🏅</div>
@@ -1082,7 +1132,7 @@
         <button class="service-card-cta" onclick="showPage('contact')">Nous contacter →</button>
       </div>
 
-      <!-- Carte 3 — Stratégie RSE -->
+      <!-- Carte 3 : Stratégie RSE -->
       <div class="service-card">
         <div class="service-card-icon blue">🗺️</div>
         <h3 class="service-card-title">Stratégie RSE</h3>
@@ -1116,11 +1166,11 @@
     <div class="radf-left">
       <p class="radf-label">Indice propriétaire</p>
       <h2 class="radf-section-title">L'indice RADF :<br>mesurer ce que votre rapport dit vraiment.</h2>
-      <p class="radf-section-body">Développé à partir d'une recherche doctorale en sciences de gestion, le RADF mesure la distance entre les engagements formulés et les preuves apportées — chapitre par chapitre. Ses résultats anticipent les points de vigilance que vos auditeurs et vos parties prenantes identifieront.</p>
+      <p class="radf-section-body">Développé à partir d'une recherche doctorale en sciences de gestion, le RADF mesure la distance entre les engagements formulés et les preuves apportées, chapitre par chapitre. Ses résultats anticipent les points de vigilance que vos auditeurs et vos parties prenantes identifieront.</p>
     </div>
     <div class="radf-right">
       <div class="radf-pillars">
-        <div class="radf-pillar"><div class="pillar-icon">R</div><div><p class="pillar-name">Rhétorique</p><p class="pillar-desc">Analyse du registre lexical — assertions fortes vs modulations et réserves.</p></div></div>
+        <div class="radf-pillar"><div class="pillar-icon">R</div><div><p class="pillar-name">Rhétorique</p><p class="pillar-desc">Analyse du registre lexical : assertions fortes vs modulations et réserves.</p></div></div>
         <div class="radf-pillar"><div class="pillar-icon">A</div><div><p class="pillar-name">Adéquation</p><p class="pillar-desc">Vérification de la cohérence entre les thèmes abordés et les enjeux matériels identifiés.</p></div></div>
         <div class="radf-pillar"><div class="pillar-icon">D</div><div><p class="pillar-name">Données</p><p class="pillar-desc">Densité et fiabilité des indicateurs chiffrés par rapport aux affirmations qualitatives.</p></div></div>
         <div class="radf-pillar"><div class="pillar-icon">F</div><div><p class="pillar-name">Faits</p><p class="pillar-desc">Présence de preuves concrètes, datées et vérifiables pour chaque engagement déclaré.</p></div></div>
@@ -1131,11 +1181,11 @@
     <p class="section-eyebrow">Tarification</p>
     <h2 class="section-title">Des forfaits adaptés<br>à votre taille.</h2>
     <div class="pricing-grid">
-      <div class="price-card"><p class="price-tier">PME</p><p class="price-name">Starter</p><p class="price-amount">8 – 15 M FCFA</p><div class="price-divider"></div><p class="price-includes">Modules 1 + 3 + 4<br>Diagnostic · Rédaction RADF · Mise en page<br><br>Idéal pour une première publication VSME ou Note 35 OHADA.</p></div>
-      <div class="price-card featured"><p class="price-tier">ETI recommandé</p><p class="price-name">Essential</p><p class="price-amount">20 – 40 M FCFA</p><div class="price-divider"></div><p class="price-includes">Modules 1 + 2 + 3 + 4<br>Diagnostic · Collecte · Rédaction RADF · Design<br><br>Pour une ETI publiée pour la première ou deuxième fois.</p></div>
-      <div class="price-card"><p class="price-tier">ETI filiale</p><p class="price-name">Premium</p><p class="price-amount">50 – 80 M FCFA</p><div class="price-divider"></div><p class="price-includes">Modules 1 à 6<br>Mission complète + formation équipes + veille<br><br>Pour les filiales de groupes soumis à la CSRD européenne.</p></div>
-      <div class="price-card"><p class="price-tier">Évaluation</p><p class="price-name">EcoVadis</p><p class="price-amount">5 – 12 M FCFA</p><div class="price-divider"></div><p class="price-includes">Diagnostic EcoVadis · Plan d'amélioration · Accompagnement au questionnaire · Formation équipes<br><br>Pour les entreprises sollicitées par leurs clients pour une notation EcoVadis.</p></div>
-      <div class="price-card"><p class="price-tier">Récurrent</p><p class="price-name">Veille</p><p class="price-amount">2 – 4 M FCFA / an</p><div class="price-divider"></div><p class="price-includes">Module 5 seul<br>Newsletter · Alertes réglementaires · Mises à jour OHADA & CSRD<br><br>Abonnement annuel activable indépendamment.</p></div>
+      <div class="price-card"><p class="price-tier">PME</p><p class="price-name">Starter</p><p class="price-amount">8 à 15 M FCFA</p><div class="price-divider"></div><p class="price-includes">Modules 1 + 3 + 4<br>Diagnostic · Rédaction RADF · Mise en page<br><br>Idéal pour une première publication VSME ou Note 35 OHADA.</p></div>
+      <div class="price-card featured"><p class="price-tier">ETI recommandé</p><p class="price-name">Essential</p><p class="price-amount">20 à 40 M FCFA</p><div class="price-divider"></div><p class="price-includes">Modules 1 + 2 + 3 + 4<br>Diagnostic · Collecte · Rédaction RADF · Design<br><br>Pour une ETI publiée pour la première ou deuxième fois.</p></div>
+      <div class="price-card"><p class="price-tier">ETI filiale</p><p class="price-name">Premium</p><p class="price-amount">50 à 80 M FCFA</p><div class="price-divider"></div><p class="price-includes">Modules 1 à 6<br>Mission complète + formation équipes + veille<br><br>Pour les filiales de groupes soumis à la CSRD européenne.</p></div>
+      <div class="price-card"><p class="price-tier">Évaluation</p><p class="price-name">EcoVadis</p><p class="price-amount">5 à 12 M FCFA</p><div class="price-divider"></div><p class="price-includes">Diagnostic EcoVadis · Plan d'amélioration · Accompagnement au questionnaire · Formation équipes<br><br>Pour les entreprises sollicitées par leurs clients pour une notation EcoVadis.</p></div>
+      <div class="price-card"><p class="price-tier">Récurrent</p><p class="price-name">Veille</p><p class="price-amount">2 à 4 M FCFA / an</p><div class="price-divider"></div><p class="price-includes">Module 5 seul<br>Newsletter · Alertes réglementaires · Mises à jour OHADA & CSRD<br><br>Abonnement annuel activable indépendamment.</p></div>
     </div>
   </div>
   <footer>
@@ -1151,11 +1201,147 @@
 
 
 
+<!-- ================= PAGE TERRITOIRES : pôle AKILI ESG Territoires =================
+     Ajoutée le 09/12/2026. Textes repris de l'ancienne offre de 360regions.com
+     (« le cabinet 360Régions »), sans aucune mention des médias ni des portails.
+     « Affaires publiques » n'est PAS publiée : elle attend l'inscription d'AKILI
+     France au répertoire HATVP (brief § 3.4). Ne pas l'ajouter avant.
+     Tarifs FCFA / euros : non fixés, rien n'est affiché. -->
+<div id="page-territoires" class="page">
+  <div class="services-hero">
+    <div>
+      <p class="section-eyebrow">AKILI ESG Territoires</p>
+      <h1 class="page-title">Relier les territoires<br>africains <em style="color:var(--ochre-light)">à l'Europe.</em></h1>
+    </div>
+    <p class="page-intro">Le pôle Territoires d'AKILI ESG aide les collectivités et les entreprises de Côte d'Ivoire, du Mali et d'Afrique à se développer en France, en Belgique, en Italie et au Luxembourg : connaître le terrain, trouver les bons interlocuteurs, nouer des coopérations, ouvrir des marchés.</p>
+  </div>
+
+  <div class="story-grid">
+    <div class="story-text">
+      <p class="section-eyebrow">Notre histoire</p>
+      <h2 class="section-title" style="font-size:clamp(28px,3vw,40px)">Né du terrain,<br><em>tourné vers l'Europe.</em></h2>
+      <p>En travaillant chaque jour au contact des territoires ivoiriens, nous avons appris à connaître leurs acteurs, leurs besoins et leurs ressources.</p>
+      <p>Nous avons aussi vu combien les territoires africains restent mal connus en Europe, et combien de collectivités et d'entreprises européennes cherchent un partenaire en Afrique sans savoir à qui s'adresser.</p>
+      <p><strong>Le pôle Territoires est né de ce constat :</strong> mettre ce savoir du terrain au service des territoires, de part et d'autre de la Méditerranée.</p>
+    </div>
+    <div class="story-stats" style="display:flex;flex-direction:column;justify-content:space-between;gap:24px;">
+      <span style="font-family:var(--font-display);font-size:96px;line-height:.6;color:var(--ochre);">“</span>
+      <p style="font-family:var(--font-display);font-size:clamp(22px,2.2vw,30px);line-height:1.35;">Une région bien connue est une région qui attire. Notre rôle est de faire connaître les atouts des territoires africains, et de les relier à ceux qui, en Europe, peuvent les faire grandir.</p>
+      <p style="font-size:13px;color:rgba(245,240,230,0.6);">Notre conviction · <span style="color:var(--ochre-light)">AKILI ESG Territoires</span></p>
+    </div>
+  </div>
+
+  <div class="services-cards-section">
+    <div class="services-cards-header">
+      <p class="section-eyebrow">Nos métiers</p>
+      <h2>Cinq métiers au service<br>des territoires.</h2>
+      <p>Pour les collectivités, les entreprises et les institutions, entre l'Afrique et l'Europe.</p>
+    </div>
+    <div class="services-cards-grid">
+
+      <div class="service-card">
+        <div class="service-card-icon green">🧭</div>
+        <h3 class="service-card-title">Intelligence territoriale</h3>
+        <p class="service-card-desc">Connaître un territoire avant d'y agir : ses atouts, ses acteurs, ses filières et ses opportunités, en Afrique comme en Europe.</p>
+        <div class="service-card-bullets">
+          <span class="service-bullet">Diagnostic de territoire</span>
+          <span class="service-bullet">Cartographie des acteurs</span>
+          <span class="service-bullet">Veille en Côte d'Ivoire et en Europe</span>
+          <span class="service-bullet">Notes d'opportunités</span>
+        </div>
+        <button class="service-card-cta" onclick="contacterPole('Territoires')">Nous contacter →</button>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-icon ochre">🤝</div>
+        <h3 class="service-card-title">Développement commercial et économique en Europe</h3>
+        <p class="service-card-desc">Aider les territoires africains et leurs entreprises à trouver des partenaires, des clients et des investisseurs en France, en Belgique, en Italie et au Luxembourg.</p>
+        <div class="service-card-bullets">
+          <span class="service-bullet">Étude de marché cible</span>
+          <span class="service-bullet">Partenaires, acheteurs, investisseurs</span>
+          <span class="service-bullet">Rendez-vous d'affaires et missions</span>
+          <span class="service-bullet">Suivi des contacts</span>
+        </div>
+        <button class="service-card-cta" onclick="contacterPole('Territoires')">Nous contacter →</button>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-icon blue">🌍</div>
+        <h3 class="service-card-title">Coopération entre collectivités et jumelages</h3>
+        <p class="service-card-desc">Mettre en relation les collectivités africaines avec des collectivités françaises, belges, italiennes et luxembourgeoises, et faire vivre les jumelages.</p>
+        <div class="service-card-bullets">
+          <span class="service-bullet">Recherche de collectivités partenaires</span>
+          <span class="service-bullet">Accords de coopération et jumelages</span>
+          <span class="service-bullet">Visites de délégations</span>
+          <span class="service-bullet">Suivi des projets communs</span>
+        </div>
+        <button class="service-card-cta" onclick="contacterPole('Territoires')">Nous contacter →</button>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-icon green">🎤</div>
+        <h3 class="service-card-title">Événements institutionnels</h3>
+        <p class="service-card-desc">Concevoir et organiser vos forums, rencontres, visites officielles et délégations, de l'invitation au compte rendu.</p>
+        <div class="service-card-bullets">
+          <span class="service-bullet">Programme et intervenants</span>
+          <span class="service-bullet">Logistique, accueil, protocole</span>
+          <span class="service-bullet">Délégations Afrique et Europe</span>
+          <span class="service-bullet">Couverture texte, photo, vidéo</span>
+        </div>
+        <button class="service-card-cta" onclick="contacterPole('Territoires')">Nous contacter →</button>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card-icon ochre">📣</div>
+        <h3 class="service-card-title">Communication institutionnelle</h3>
+        <p class="service-card-desc">Communiqués, relations presse, films, podcasts, site institutionnel et formation de vos équipes au numérique et à l'IA.</p>
+        <div class="service-card-bullets">
+          <span class="service-bullet">Communiqués et relations presse</span>
+          <span class="service-bullet">Films, reportages, podcasts</span>
+          <span class="service-bullet">Site institutionnel</span>
+          <span class="service-bullet">Formation au numérique et à l'IA</span>
+        </div>
+        <button class="service-card-cta" onclick="contacterPole('Territoires')">Nous contacter →</button>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="modules-grid">
+    <div style="padding: 48px 40px 8px; border-bottom: 1px solid var(--border);">
+      <p class="section-eyebrow">Notre méthode</p>
+      <h2 class="section-title" style="font-size: clamp(28px,3vw,40px); margin-bottom: 0;">Comprendre, relier,<br><em>faire entendre.</em></h2>
+    </div>
+    <div class="module-row" style="grid-template-columns:80px 1fr"><div class="module-num-cell"><span class="module-num">01</span></div><div class="module-main"><span class="module-tag">Comprendre</span><p class="module-desc">L'intelligence territoriale : les atouts, les filières, les acteurs et les projets d'un territoire, avant d'y agir.</p></div></div>
+    <div class="module-row" style="grid-template-columns:80px 1fr"><div class="module-num-cell"><span class="module-num">02</span></div><div class="module-main"><span class="module-tag">Relier</span><p class="module-desc">La mise en relation des collectivités et des entreprises africaines avec leurs homologues européens : coopération, jumelages, développement commercial.</p></div></div>
+    <div class="module-row" style="grid-template-columns:80px 1fr"><div class="module-num-cell"><span class="module-num">03</span></div><div class="module-main"><span class="module-tag">Faire entendre</span><p class="module-desc">Les événements institutionnels et la communication institutionnelle.</p></div></div>
+  </div>
+
+  <div class="story-grid">
+    <div class="story-text">
+      <p class="section-eyebrow">Notre vision</p>
+      <h2 class="section-title" style="font-size:clamp(28px,3vw,40px)">Des territoires africains connus, <em>reconnus et partenaires.</em></h2>
+      <p>Une Afrique dont chaque région a sa voix, son récit et sa place dans les échanges avec l'Europe : auprès des collectivités, des entreprises, des investisseurs et de sa diaspora.</p>
+    </div>
+    <div class="story-text">
+      <p class="section-eyebrow">Pour qui</p>
+      <p>Collectivités africaines · Entreprises des territoires · Collectivités européennes · Institutions : ministères, agences, ambassades, consulats · Bailleurs et ONG.</p>
+      <button class="btn-primary" style="margin-top:8px" onclick="contacterPole('Territoires')">Parlons de votre territoire →</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left:8px">L'intelligence au service des territoires et du développement durable</span></div>
+    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Reporting</a></li><li><a onclick="showPage('territoires')">Territoires</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
+    <p class="footer-legal">© 2025 AKILI ESG · Abidjan, Côte d'Ivoire</p>
+  </footer>
+</div>
+
 <!-- ================= PAGE NOTRE HISTOIRE (NOUVEAU CONTENU) ================= -->
 <div id="page-histoire" class="page">
   <div class="histoire-hero">
     <p class="section-eyebrow">Notre histoire</p>
-    <h1 class="page-title" style="color:var(--cream)">L'intelligence<br><em style="color:var(--ochre-light)">au service de la durabilité.</em></h1>
+    <h1 class="page-title" style="color:var(--cream)">L'intelligence au service<br><em style="color:var(--ochre-light)">des territoires et du développement durable.</em></h1>
   </div>
   <div class="histoire-def">
     <div class="def-box">
@@ -1179,8 +1365,8 @@
     </div>
   </div>
   <footer>
-    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left: 8px;">L'intelligence au service de la durabilité</span></div>
-    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('equipe')">Équipe</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
+    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left: 8px;">L'intelligence au service des territoires et du développement durable</span></div>
+    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Reporting</a></li><li><a onclick="showPage('territoires')">Territoires</a></li><li><a onclick="showPage('equipe')">Équipe</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
     <p class="footer-legal">© 2025 AKILI ESG · Abidjan, Côte d'Ivoire</p>
   </footer>
 </div>
@@ -1203,9 +1389,9 @@
             <p class="founder-tag">Fondateur & Directeur</p>
             <h2 class="founder-name">Karamoko<br>Diaby</h2>
             <p class="founder-role">
-              Analyste ESG et spécialiste de la communication non financière, Karamoko Diaby accompagne les entreprises dans la structuration et la valorisation de leur démarche de durabilité. Fort d'une expérience opérationnelle en analyse ESG — évaluation de portefeuilles, notation extra-financière et audit de reporting —, il a développé une expertise pointue à l'intersection de la finance durable et de la communication institutionnelle.<br><br>
-              Chercheur en sciences de gestion à l'Université Paris 8, il est l'auteur de l'indice RADF, construit sur un corpus de 2 926 documents produits par les six principaux groupes bancaires français sur dix ans. Cet indice mesure l'écart entre les engagements ESG déclarés et les preuves effectivement apportées — un outil de rigueur autant que de crédibilité.<br><br>
-              Titulaire de deux masters — Finance & Gestion des Actifs (Paris Nanterre) et Management (CNAM) —, il intervient en Afrique de l'Ouest auprès des ETI et PME de la zone OHADA, avec une maîtrise des référentiels CSRD, ESRS, VSME et Note 35 OHADA.
+              Analyste ESG et spécialiste de la communication non financière, Karamoko Diaby accompagne les entreprises dans la structuration et la valorisation de leur démarche de durabilité. Fort d'une expérience opérationnelle en analyse ESG (évaluation de portefeuilles, notation extra-financière et audit de reporting), il a développé une expertise pointue à l'intersection de la finance durable et de la communication institutionnelle.<br><br>
+              Chercheur en sciences de gestion à l'Université Paris 8, il est l'auteur de l'indice RADF, construit sur un corpus de 2 926 documents produits par les six principaux groupes bancaires français sur dix ans. Cet indice mesure l'écart entre les engagements ESG déclarés et les preuves effectivement apportées : un outil de rigueur autant que de crédibilité.<br><br>
+              Titulaire de deux masters, Finance & Gestion des Actifs (Paris Nanterre) et Management (CNAM), il intervient en Afrique de l'Ouest auprès des ETI et PME de la zone OHADA, avec une maîtrise des référentiels CSRD, ESRS, VSME et Note 35 OHADA.
             </p>
             <div class="founder-expertise">
               <span class="expertise-tag">Analyse ESG</span><span class="expertise-tag">Communication non financière</span>
@@ -1233,9 +1419,9 @@
     <p class="section-eyebrow">Témoignages</p>
     <h2 class="section-title">Ce que disent<br><em>nos clients.</em></h2>
     <div class="testimonials-grid">
-      <div class="testi-card"><div class="testi-quote-mark">"</div><p class="testi-text">AKILI ESG nous a permis de structurer notre premier rapport VSME en moins de trois mois. Le score RADF nous a donné une vision claire de ce que nos partenaires financiers allaient retenir — et des points à corriger avant publication.</p><div class="testi-separator"></div><div class="testi-author"><span class="testi-name">Adjoua M. Kouassi</span><span class="testi-company">Directrice RSE · PME agroalimentaire, Abidjan</span><div class="testi-score"><span class="testi-radf">RADF Score : B+</span></div></div></div>
+      <div class="testi-card"><div class="testi-quote-mark">"</div><p class="testi-text">AKILI ESG nous a permis de structurer notre premier rapport VSME en moins de trois mois. Le score RADF nous a donné une vision claire de ce que nos partenaires financiers allaient retenir, et des points à corriger avant publication.</p><div class="testi-separator"></div><div class="testi-author"><span class="testi-name">Adjoua M. Kouassi</span><span class="testi-company">Directrice RSE · PME agroalimentaire, Abidjan</span><div class="testi-score"><span class="testi-radf">RADF Score : B+</span></div></div></div>
       <div class="testi-card"><div class="testi-quote-mark">"</div><p class="testi-text">La rigueur méthodologique de Karamoko est rare sur le marché ivoirien. Nous avons utilisé le rapport produit directement dans notre dossier de levée de fonds auprès d'un investisseur institutionnel européen. Résultat : zéro question sur le volet ESG.</p><div class="testi-separator"></div><div class="testi-author"><span class="testi-name">Ibrahim Sangaré</span><span class="testi-company">Directeur Financier · ETI industrielle, zone UEMOA</span><div class="testi-score"><span class="testi-radf">RADF Score : A</span></div></div></div>
-      <div class="testi-card"><div class="testi-quote-mark">"</div><p class="testi-text">La veille réglementaire mensuelle nous fait économiser des heures de travail. Elle est devenue notre référence interne sur la CSRD et la Note 35 OHADA — bien plus fiable que ce que nous trouvions ailleurs sur le marché.</p><div class="testi-separator"></div><div class="testi-author"><span class="testi-name">Marie-Claire Brou</span><span class="testi-company">Responsable RSE · Filiale d'un groupe français, Abidjan</span><div class="testi-score"><span class="testi-radf">Abonnement Veille</span></div></div></div>
+      <div class="testi-card"><div class="testi-quote-mark">"</div><p class="testi-text">La veille réglementaire mensuelle nous fait économiser des heures de travail. Elle est devenue notre référence interne sur la CSRD et la Note 35 OHADA : bien plus fiable que ce que nous trouvions ailleurs sur le marché.</p><div class="testi-separator"></div><div class="testi-author"><span class="testi-name">Marie-Claire Brou</span><span class="testi-company">Responsable RSE · Filiale d'un groupe français, Abidjan</span><div class="testi-score"><span class="testi-radf">Abonnement Veille</span></div></div></div>
     </div>
   </div>
   <div class="ecosystem-section">
@@ -1251,8 +1437,8 @@
     </div>
   </div>
   <footer>
-    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left: 8px;">L'intelligence au service de la durabilité</span></div>
-    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('histoire')">Notre histoire</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
+    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left: 8px;">L'intelligence au service des territoires et du développement durable</span></div>
+    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Reporting</a></li><li><a onclick="showPage('territoires')">Territoires</a></li><li><a onclick="showPage('histoire')">Notre histoire</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
     <p class="footer-legal">© 2025 AKILI ESG · Abidjan, Côte d'Ivoire</p>
   </footer>
 </div>
@@ -1269,12 +1455,12 @@
     <div class="contact-left">
       <div>
         <p class="section-eyebrow">Nous écrire</p>
-        <h1 class="contact-title">Parlons de<br>votre projet<br><em>de reporting.</em></h1>
+        <h1 class="contact-title">Parlons de<br>votre <em>projet.</em></h1>
         <p class="contact-body">Que vous débutiez votre première publication ou que vous souhaitiez structurer votre démarche CSRD, nous vous proposons un premier échange de 30 minutes sans engagement.</p>
       </div>
       <div class="contact-details">
-        <div class="contact-detail-item"><span class="cd-label">Localisation</span><span class="cd-value">Abidjan, Plateau — Côte d'Ivoire</span></div>
-        <div class="contact-detail-item"><span class="cd-label">Zone d'intervention</span><span class="cd-value">Afrique de l'Ouest (CEDEAO / OHADA)</span></div>
+        <div class="contact-detail-item"><span class="cd-label">Localisation</span><span class="cd-value">Abidjan, Plateau, Côte d'Ivoire</span></div>
+        <div class="contact-detail-item"><span class="cd-label">Zone d'intervention</span><span class="cd-value">Afrique de l'Ouest (CEDEAO / OHADA) et Europe</span></div>
         <div class="contact-detail-item"><span class="cd-label">Téléphone</span><a href="tel:+33616483558" class="cd-link">+33 6 16 48 35 58</a></div>
         <div class="contact-detail-item"><span class="cd-label">WhatsApp</span><a href="https://wa.me/33616483558?text=Bonjour%20Karamoko%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20vos%20services%20AKILI%20ESG." target="_blank" rel="noopener" class="cd-link cd-link-whatsapp">💬 Écrire sur WhatsApp →</a></div>
         <div class="contact-detail-item"><span class="cd-label">LinkedIn</span><a href="https://www.linkedin.com/in/karamoko-diaby-ab92a76b/" target="_blank" rel="noopener" class="cd-link">Karamoko Diaby →</a></div>
@@ -1290,12 +1476,15 @@
     <div class="contact-right">
       <h2 class="form-title">Demande de rendez-vous</h2>
       <form class="form-grid" action="https://formspree.io/f/maqvdvwv" method="POST" onsubmit="handleFormspreeSubmit(event)">
-        <input type="hidden" name="_subject" value="Nouvelle demande — AKILI ESG">
+        <input type="hidden" name="_subject" value="Nouvelle demande · AKILI ESG">
         <input type="hidden" name="_language" value="fr">
+        <input type="hidden" name="entite" value="">
         <div class="form-row"><div class="form-group"><label class="form-label">Prénom</label><input type="text" name="prenom" class="form-input" placeholder="Marie" required></div><div class="form-group"><label class="form-label">Nom</label><input type="text" name="nom" class="form-input" placeholder="Koné" required></div></div>
-        <div class="form-group"><label class="form-label">Entreprise</label><input type="text" name="entreprise" class="form-input" placeholder="Société XYZ CI" required></div>
+        <div class="form-group"><label class="form-label" for="champ-pole">Votre demande concerne</label><select id="champ-pole" name="pole" class="form-select" required><option value="">Sélectionnez un pôle</option><option value="Reporting">AKILI ESG Reporting : reporting de durabilité</option><option value="Territoires">AKILI ESG Territoires : collectivités et institutions</option><option value="Je ne sais pas">Je ne sais pas encore</option></select></div>
+        <div class="form-group"><label class="form-label" for="champ-pays">Pays de l’organisation</label><select id="champ-pays" name="pays" class="form-select" required><option value="">Sélectionnez un pays</option><optgroup label="Afrique"><option>Côte d’Ivoire</option><option>Bénin</option><option>Burkina Faso</option><option>Cameroun</option><option>Ghana</option><option>Guinée</option><option>Mali</option><option>Niger</option><option>Sénégal</option><option>Togo</option><option>Autre pays d’Afrique</option></optgroup><optgroup label="Europe"><option>France</option><option>Belgique</option><option>Luxembourg</option><option>Italie</option><option>Suisse</option><option>Autre pays d’Europe</option></optgroup><option>Autre pays</option></select></div>
+        <div class="form-group"><label class="form-label">Organisation</label><input type="text" name="entreprise" class="form-input" placeholder="Société, collectivité, institution" required></div>
         <div class="form-group"><label class="form-label">Email professionnel</label><input type="email" name="email" class="form-input" placeholder="m.kone@xyz.ci" required></div>
-        <div class="form-group"><label class="form-label">Votre besoin</label><select name="besoin" class="form-select"><option value="">Sélectionnez une option</option><option>Première publication VSME / Note 35 OHADA (PME)</option><option>Rapport de durabilité CSRD (ETI / filiale)</option><option>Audit et score RADF d'un rapport existant</option><option>Formation équipes internes</option><option>Abonnement veille réglementaire</option><option>Autre / je ne sais pas encore</option></select></div>
+        <div class="form-group"><label class="form-label">Votre besoin</label><select name="besoin" class="form-select"><option value="">Sélectionnez une option</option><option>Première publication VSME / Note 35 OHADA (PME)</option><option>Rapport de durabilité CSRD (ETI / filiale)</option><option>Audit et score RADF d'un rapport existant</option><option>Formation équipes internes</option><option>Abonnement veille réglementaire</option><option>Projet de territoire ou de coopération (pôle Territoires)</option><option>Autre / je ne sais pas encore</option></select></div>
         <div class="form-group"><label class="form-label">Message (facultatif)</label><textarea name="message" class="form-textarea" placeholder="Décrivez brièvement votre situation, votre secteur, vos éventuelles contraintes calendaires..."></textarea></div>
         <div><button type="submit" class="form-submit" id="contact-submit-btn">Envoyer la demande →</button><p class="form-note">Réponse sous 48 heures ouvrées. Premier échange de 30 min sans engagement.</p></div>
         <div class="form-success" id="form-success">✓ Votre demande a bien été envoyée. Karamoko Diaby vous contactera dans les 48 heures.</div>
@@ -1331,17 +1520,17 @@
             Pour une filiale, une partie du Scope 3 est demandée (achats de petit équipement, déplacements pros, fret). Vous pouvez utiliser des facteurs d’émission moyens (ex. : base Carbone de l’ADEME). L’exhaustivité parfaite n’est pas exigée en année 1.</p>
 
             <p><strong>Q6 : Que faire en cas de joint-venture (50/50 avec un partenaire local) ?</strong><br>
-            Si le groupe européen a le contrôle exclusif (selon IFRS 10), la filiale est concernée. En cas de contrôle conjoint, les règles sont floues – consultez le groupe et un avocat.</p>
+            Si le groupe européen a le contrôle exclusif (selon IFRS 10), la filiale est concernée. En cas de contrôle conjoint, les règles sont floues : consultez le groupe et un avocat.</p>
 
             <p><strong>Q7 : Le RGPD s’applique-t-il quand on transmet des données sur les salaires ?</strong><br>
             Oui, si la filiale traite des données de citoyens européens (cas rare en Afrique). Par sécurité, anonymisez toujours les données personnelles avant envoi à la maison mère.</p>
 
             <p><strong>Q8 : En résumé, comment savoir si je suis concerné ?</strong><br>
             <strong>Tableau récapitulatif :</strong><br>
-            – Filiale à 100 % d’un groupe européen, CA groupe > 150 M€ → <strong>Oui</strong> (obligation de fournir les données au groupe)<br>
-            – Filiale à 100 %, CA groupe < 150 M€ → Non directement, mais indirectement via contrats<br>
-            – Fournisseur local indépendant (sans lien de capital) → Non (sauf clause contractuelle)<br>
-            – PME locale sans lien avec l’UE → Non</p>
+            • Filiale à 100 % d’un groupe européen, CA groupe > 150 M€ → <strong>Oui</strong> (obligation de fournir les données au groupe)<br>
+            • Filiale à 100 %, CA groupe < 150 M€ → Non directement, mais indirectement via contrats<br>
+            • Fournisseur local indépendant (sans lien de capital) → Non (sauf clause contractuelle)<br>
+            • PME locale sans lien avec l’UE → Non</p>
 
             <p><strong>Q9 : Quand faut-il commencer ?</strong><br>
             Dès maintenant. Pour les données de l’exercice 2025, le reporting est prévu en 2026. Vous avez donc moins d’un an pour collecter les données rétrospectives.</p>
@@ -1354,18 +1543,18 @@
 
 
 
-      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span class="faq-q-text">La Note 35 OHADA est-elle obligatoire pour mon entreprise ?</span><div class="faq-icon">+</div></button><div class="faq-answer"><p class="faq-tag">OHADA · Obligation</p><p class="faq-a-text">La Note 35 de l'OHADA impose aux entreprises d'une certaine taille établies dans les États membres de produire des informations extra-financières dans leurs états financiers annuels. En pratique, les sociétés dont le chiffre d'affaires dépasse un seuil fixé par les autorités nationales, ou celles cotées sur la BRVM, sont directement concernées. Mais au-delà de l'obligation stricte, un nombre croissant de donneurs d'ordre, de banques commerciales et de fonds d'investissement actifs en zone UEMOA conditionnent leur engagement à la production d'un rapport extra-financier structuré — rendant la démarche stratégique même pour les entreprises qui ne seraient pas formellement obligées.</p></div></div>
+      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span class="faq-q-text">La Note 35 OHADA est-elle obligatoire pour mon entreprise ?</span><div class="faq-icon">+</div></button><div class="faq-answer"><p class="faq-tag">OHADA · Obligation</p><p class="faq-a-text">La Note 35 de l'OHADA impose aux entreprises d'une certaine taille établies dans les États membres de produire des informations extra-financières dans leurs états financiers annuels. En pratique, les sociétés dont le chiffre d'affaires dépasse un seuil fixé par les autorités nationales, ou celles cotées sur la BRVM, sont directement concernées. Mais au-delà de l'obligation stricte, un nombre croissant de donneurs d'ordre, de banques commerciales et de fonds d'investissement actifs en zone UEMOA conditionnent leur engagement à la production d'un rapport extra-financier structuré, rendant la démarche stratégique même pour les entreprises qui ne seraient pas formellement obligées.</p></div></div>
 
-      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span class="faq-q-text">Quelle est la différence entre la CSRD et le standard VSME ?</span><div class="faq-icon">+</div></button><div class="faq-answer"><p class="faq-tag">CSRD · VSME · Europe</p><p class="faq-a-text">La CSRD (Corporate Sustainability Reporting Directive) est la directive européenne qui s'applique aux grandes entreprises et aux sociétés cotées dans l'UE — ainsi qu'à leurs filiales hors UE dont le chiffre d'affaires consolidé dépasse 150 M€. Elle impose des rapports détaillés selon les normes ESRS. Le VSME (Voluntary Standard for Small and Medium Enterprises) est une norme simplifiée, d'application volontaire, conçue pour les PME qui ne sont pas directement soumises à la CSRD mais qui sont sollicitées par leurs clients ou partenaires financiers européens pour produire des données ESG.</p></div></div>
+      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span class="faq-q-text">Quelle est la différence entre la CSRD et le standard VSME ?</span><div class="faq-icon">+</div></button><div class="faq-answer"><p class="faq-tag">CSRD · VSME · Europe</p><p class="faq-a-text">La CSRD (Corporate Sustainability Reporting Directive) est la directive européenne qui s'applique aux grandes entreprises et aux sociétés cotées dans l'UE, ainsi qu'à leurs filiales hors UE dont le chiffre d'affaires consolidé dépasse 150 M€. Elle impose des rapports détaillés selon les normes ESRS. Le VSME (Voluntary Standard for Small and Medium Enterprises) est une norme simplifiée, d'application volontaire, conçue pour les PME qui ne sont pas directement soumises à la CSRD mais qui sont sollicitées par leurs clients ou partenaires financiers européens pour produire des données ESG.</p></div></div>
       <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span class="faq-q-text">Mon entreprise doit-elle réaliser une analyse de double matérialité ?</span><div class="faq-icon">+</div></button><div class="faq-answer"><p class="faq-tag">Double matérialité · ESRS</p><p class="faq-a-text">La double matérialité est au cœur des ESRS : elle consiste à identifier à la fois les enjeux environnementaux et sociaux qui impactent votre entreprise (matérialité financière) et les impacts que votre activité produit sur l'environnement et la société (matérialité d'impact). Si vous êtes soumis à la CSRD ou si vous cherchez à aligner votre rapport sur les ESRS, cette analyse est obligatoire. Pour un rapport aligné sur la Note 35 OHADA ou le VSME, elle reste fortement recommandée : elle structure votre démarche, renforce la crédibilité de votre publication et permet d'anticiper les attentes de vos parties prenantes. C'est l'une des premières étapes de notre Module 01.</p></div></div>
       <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span class="faq-q-text">Qu'est-ce que l'indice RADF et comment est-il calculé ?</span><div class="faq-icon">+</div></button><div class="faq-answer"><p class="faq-tag">RADF · Méthodologie</p><p class="faq-a-text">Le RADF (Rhétorique, Adéquation, Données, Faits) est un indice propriétaire développé à partir d'une recherche doctorale en sciences de gestion portant sur les grandes banques françaises. Il mesure, chapitre par chapitre d'un rapport de durabilité, l'écart entre les engagements déclarés et les preuves effectivement fournies. Le calcul repose sur quatre axes : l'analyse du registre lexical (proportion d'affirmations fortes vs modalisées), la cohérence entre les thèmes traités et les enjeux matériels identifiés, la densité des indicateurs chiffrés par rapport aux énoncés qualitatifs, et la présence de preuves concrètes et datées. Chaque rapport reçoit un score par chapitre et un score global, accompagné de recommandations précises. C'est à la fois un outil de contrôle qualité avant publication et un argument de crédibilité auprès de vos parties prenantes.</p></div></div>
       <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span class="faq-q-text">En combien de temps peut-on produire un rapport de durabilité complet ?</span><div class="faq-icon">+</div></button><div class="faq-answer"><p class="faq-tag">Délais · Production</p><p class="faq-a-text">Pour une première publication, nous planifions en général 8 semaines à partir du lancement effectif de la mission. La phase de diagnostic et de collecte de données (Modules 01 et 02) représente 3 à 4 semaines, selon la disponibilité des interlocuteurs internes et la qualité des données existantes. La rédaction, la validation RADF et la mise en page représentent les 4 à 5 semaines suivantes. Pour les entreprises qui renouvellent une publication annuelle, le délai peut être réduit à 5 à 6 semaines grâce à la réutilisation du cadre méthodologique et de la base de données KPI construite lors de la première mission.</p></div></div>
-      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span class="faq-q-text">Nos données internes sont-elles suffisantes pour commencer ?</span><div class="faq-icon">+</div></button><div class="faq-answer"><p class="faq-tag">Données · Préparation</p><p class="faq-a-text">La plupart de nos clients démarrent avec des données partielles, dispersées ou non structurées — et c'est tout à fait normal. Notre Module 02 est précisément conçu pour auditer vos données existantes, identifier les lacunes et mettre en place un protocole de collecte adapté à vos moyens. Nous travaillons souvent à partir de fichiers Excel, de rapports internes, de données RH ou financières déjà disponibles. Ce qui compte au départ, c'est la volonté de construire une démarche solide — pas la perfection des données initiales. Nous vous guidons pas à pas pour atteindre un niveau de qualité publiable et auditable.</p></div></div>
+      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)"><span class="faq-q-text">Nos données internes sont-elles suffisantes pour commencer ?</span><div class="faq-icon">+</div></button><div class="faq-answer"><p class="faq-tag">Données · Préparation</p><p class="faq-a-text">La plupart de nos clients démarrent avec des données partielles, dispersées ou non structurées, et c'est tout à fait normal. Notre Module 02 est précisément conçu pour auditer vos données existantes, identifier les lacunes et mettre en place un protocole de collecte adapté à vos moyens. Nous travaillons souvent à partir de fichiers Excel, de rapports internes, de données RH ou financières déjà disponibles. Ce qui compte au départ, c'est la volonté de construire une démarche solide, pas la perfection des données initiales. Nous vous guidons pas à pas pour atteindre un niveau de qualité publiable et auditable.</p></div></div>
     </div>
   </div>
   <footer>
-    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left: 8px;">L'intelligence au service de la durabilité</span></div>
-    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('histoire')">Notre histoire</a></li><li><a onclick="showPage('equipe')">Équipe</a></li></ul>
+    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left: 8px;">L'intelligence au service des territoires et du développement durable</span></div>
+    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Reporting</a></li><li><a onclick="showPage('territoires')">Territoires</a></li><li><a onclick="showPage('histoire')">Notre histoire</a></li><li><a onclick="showPage('equipe')">Équipe</a></li></ul>
     <p class="footer-legal">© 2025 AKILI ESG · Abidjan, Côte d'Ivoire</p>
   </footer>
 </div>
@@ -1389,17 +1578,17 @@
   <div class="blog-grid-section">
     <div class="blog-grid" id="blog-grid">
       <!-- Les 6 cartes du blog (identiques à celles du code fonctionnel) -->
-      <div class="blog-card" data-cat="ohada" onclick="openArticle(0)"><div class="blog-card-meta"><span class="blog-cat">OHADA</span><span class="blog-read-time">5 min de lecture</span></div><h3 class="blog-card-title">Note 35 OHADA : ce que votre entreprise doit publier en 2025</h3><p class="blog-card-excerpt">Obligations, seuils d'application, indicateurs attendus — tout ce qu'il faut savoir pour se mettre en conformité sans se perdre dans les textes.</p><div class="blog-card-author"><div class="blog-author-avatar">K</div><div><div class="blog-author-name">Karamoko Diaby</div><div class="blog-author-date">Avril 2025</div></div></div><span class="blog-card-link">Lire l'article →</span></div>
+      <div class="blog-card" data-cat="ohada" onclick="openArticle(0)"><div class="blog-card-meta"><span class="blog-cat">OHADA</span><span class="blog-read-time">5 min de lecture</span></div><h3 class="blog-card-title">Note 35 OHADA : ce que votre entreprise doit publier en 2025</h3><p class="blog-card-excerpt">Obligations, seuils d'application, indicateurs attendus : tout ce qu'il faut savoir pour se mettre en conformité sans se perdre dans les textes.</p><div class="blog-card-author"><div class="blog-author-avatar">K</div><div><div class="blog-author-name">Karamoko Diaby</div><div class="blog-author-date">Avril 2025</div></div></div><span class="blog-card-link">Lire l'article →</span></div>
       <div class="blog-card" data-cat="ecovadis" onclick="openArticle(1)"><div class="blog-card-meta"><span class="blog-cat">EcoVadis</span><span class="blog-read-time">6 min de lecture</span></div><h3 class="blog-card-title">EcoVadis en zone UEMOA : comment préparer votre première évaluation</h3><p class="blog-card-excerpt">De plus en plus d'entreprises ivoiriennes reçoivent une invitation EcoVadis de leurs clients européens. Voici comment aborder le questionnaire avec méthode.</p><div class="blog-card-author"><div class="blog-author-avatar">K</div><div><div class="blog-author-name">Karamoko Diaby</div><div class="blog-author-date">Mars 2025</div></div></div><span class="blog-card-link">Lire l'article →</span></div>
       <div class="blog-card" data-cat="csrd" onclick="openArticle(2)"><div class="blog-card-meta"><span class="blog-cat">CSRD</span><span class="blog-read-time">7 min de lecture</span></div><h3 class="blog-card-title">CSRD et filiales africaines : êtes-vous concerné ?</h3><p class="blog-card-excerpt">La directive européenne s'étend au-delà des frontières de l'UE. Si vous êtes filiale ou fournisseur d'un groupe européen, voici ce que cela implique concrètement pour vous.</p><div class="blog-card-author"><div class="blog-author-avatar">K</div><div><div class="blog-author-name">Karamoko Diaby</div><div class="blog-author-date">Février 2025</div></div></div><span class="blog-card-link">Lire l'article →</span></div>
       <div class="blog-card" data-cat="esg" onclick="openArticle(3)"><div class="blog-card-meta"><span class="blog-cat">ESG Afrique</span><span class="blog-read-time">5 min de lecture</span></div><h3 class="blog-card-title">Double matérialité : guide pratique pour les ETI d'Afrique de l'Ouest</h3><p class="blog-card-excerpt">Comprendre la double matérialité en 2025, c'est identifier à la fois ce qui vous expose et ce que vous faites subir. Un exercice stratégique, pas un simple formulaire.</p><div class="blog-card-author"><div class="blog-author-avatar">K</div><div><div class="blog-author-name">Karamoko Diaby</div><div class="blog-author-date">Janvier 2025</div></div></div><span class="blog-card-link">Lire l'article →</span></div>
-      <div class="blog-card" data-cat="radf" onclick="openArticle(4)"><div class="blog-card-meta"><span class="blog-cat">Indice RADF</span><span class="blog-read-time">6 min de lecture</span></div><h3 class="blog-card-title">Pourquoi votre rapport ESG ne convainc pas vos investisseurs</h3><p class="blog-card-excerpt">Un rapport peut être complet, bien mis en page et parfaitement conforme — et pourtant ne pas convaincre. L'indice RADF explique pourquoi, et comment y remédier.</p><div class="blog-card-author"><div class="blog-author-avatar">K</div><div><div class="blog-author-name">Karamoko Diaby</div><div class="blog-author-date">Décembre 2024</div></div></div><span class="blog-card-link">Lire l'article →</span></div>
+      <div class="blog-card" data-cat="radf" onclick="openArticle(4)"><div class="blog-card-meta"><span class="blog-cat">Indice RADF</span><span class="blog-read-time">6 min de lecture</span></div><h3 class="blog-card-title">Pourquoi votre rapport ESG ne convainc pas vos investisseurs</h3><p class="blog-card-excerpt">Un rapport peut être complet, bien mis en page et parfaitement conforme, et pourtant ne pas convaincre. L'indice RADF explique pourquoi, et comment y remédier.</p><div class="blog-card-author"><div class="blog-author-avatar">K</div><div><div class="blog-author-name">Karamoko Diaby</div><div class="blog-author-date">Décembre 2024</div></div></div><span class="blog-card-link">Lire l'article →</span></div>
       <div class="blog-card" data-cat="esg" onclick="openArticle(5)"><div class="blog-card-meta"><span class="blog-cat">ESG Afrique</span><span class="blog-read-time">4 min de lecture</span></div><h3 class="blog-card-title">Financement vert en zone UEMOA : les nouvelles exigences ESG des bailleurs</h3><p class="blog-card-excerpt">DFI, fonds d'impact, banques commerciales régionales : les critères ESG conditionnent désormais l'accès au financement. Tour d'horizon des attentes en 2025.</p><div class="blog-card-author"><div class="blog-author-avatar">K</div><div><div class="blog-author-name">Karamoko Diaby</div><div class="blog-author-date">Novembre 2024</div></div></div><span class="blog-card-link">Lire l'article →</span></div>
     </div>
   </div>
   <footer>
-    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left: 8px;">L'intelligence au service de la durabilité</span></div>
-    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('histoire')">Notre histoire</a></li><li><a onclick="showPage('equipe')">Équipe</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
+    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left: 8px;">L'intelligence au service des territoires et du développement durable</span></div>
+    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Reporting</a></li><li><a onclick="showPage('territoires')">Territoires</a></li><li><a onclick="showPage('histoire')">Notre histoire</a></li><li><a onclick="showPage('equipe')">Équipe</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
     <p class="footer-legal">© 2025 AKILI ESG · Abidjan, Côte d'Ivoire</p>
   </footer>
 </div>
@@ -1422,9 +1611,9 @@
 
   <!-- HERO -->
   <div class="demo-hero">
-    <div class="demo-hero-eyebrow">⚡ AKILI ESG — Plateforme de reporting automatisé</div>
+    <div class="demo-hero-eyebrow">⚡ AKILI ESG · Plateforme de reporting automatisé</div>
     <h1>Le rapport RSE de votre entreprise,<br><em>produit en quelques semaines.</em></h1>
-    <p>AKILI ESG automatise la collecte, la structuration et la rédaction de vos rapports de durabilité — conformes CSRD, Note 35 OHADA et EcoVadis. Conçue nativement pour l'Afrique de l'Ouest.</p>
+    <p>AKILI ESG automatise la collecte, la structuration et la rédaction de vos rapports de durabilité, conformes CSRD, Note 35 OHADA et EcoVadis. Conçue nativement pour l'Afrique de l'Ouest.</p>
     <div class="demo-hero-ctas">
       <a href="https://calendly.com/karamokobehdiaby/30min" target="_blank" rel="noopener" class="btn-demo-primary">📅 Voir la démo en live →</a>
       <button class="btn-demo-ghost" onclick="showPage('contact')">Parler à un expert</button>
@@ -1480,7 +1669,7 @@
       <div class="demo-feature">
         <div class="demo-feature-icon">📄</div>
         <div class="demo-feature-title">Rapport automatisé</div>
-        <div class="demo-feature-desc">Génération du rapport RSE en quelques clics — narration assistée par IA, export PDF aux couleurs de votre entreprise.</div>
+        <div class="demo-feature-desc">Génération du rapport RSE en quelques clics : narration assistée par IA, export PDF aux couleurs de votre entreprise.</div>
       </div>
       <div class="demo-feature">
         <div class="demo-feature-icon">🔍</div>
@@ -1490,7 +1679,7 @@
       <div class="demo-feature">
         <div class="demo-feature-icon">📊</div>
         <div class="demo-feature-title">Indice RADF</div>
-        <div class="demo-feature-desc">Score de cohérence exclusif AKILI ESG — mesure l'écart entre ce que vous déclarez et ce que vous démontrez réellement.</div>
+        <div class="demo-feature-desc">Score de cohérence exclusif AKILI ESG : mesure l'écart entre ce que vous déclarez et ce que vous démontrez réellement.</div>
       </div>
       <div class="demo-feature">
         <div class="demo-feature-icon">📶</div>
@@ -1521,8 +1710,8 @@
   </div>
 
   <footer>
-    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left:8px">L'intelligence au service de la durabilité</span></div>
-    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
+    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left:8px">L'intelligence au service des territoires et du développement durable</span></div>
+    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Reporting</a></li><li><a onclick="showPage('territoires')">Territoires</a></li><li><a onclick="showPage('blog')">Blog</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
     <p class="footer-legal">© 2025 AKILI ESG · Abidjan, Côte d'Ivoire</p>
   </footer>
 </div>
@@ -1602,9 +1791,28 @@
     e.target.querySelector('.form-submit').disabled = true;
     e.target.querySelector('.form-submit').textContent = 'Envoyé ✓';
   }
+  // Pôle AKILI ESG Territoires : ouvre le contact avec le pôle déjà choisi.
+  function contacterPole(pole) {
+    showPage('contact');
+    const sel = document.getElementById('champ-pole');
+    if (sel) sel.value = pole;
+  }
+
+  // Routage interne des demandes (brief du 09/12/2026, § 3.5) : pays d'Afrique →
+  // AKILI Côte d'Ivoire (FCFA), pays d'Europe → AKILI France (euros). Visible
+  // seulement dans l'objet et le champ « entite » du message reçu.
+  const PAYS_EUROPE = ['France', 'Belgique', 'Luxembourg', 'Italie', 'Suisse', 'Autre pays d’Europe'];
+  function entitePour(pays) {
+    if (!pays || pays === 'Autre pays') return 'À trier';
+    return PAYS_EUROPE.includes(pays) ? 'AKILI France' : 'AKILI Côte d’Ivoire';
+  }
+
   async function handleFormspreeSubmit(e) {
     e.preventDefault();
     const form = e.target;
+    const entite = entitePour(form.pays.value);
+    form.elements['entite'].value = entite;
+    form.elements['_subject'].value = '[' + entite + '] [' + form.pole.value + '] Nouvelle demande · AKILI ESG';
     const btn = form.querySelector('#contact-submit-btn');
     btn.disabled = true;
     btn.textContent = 'Envoi en cours…';
@@ -1671,7 +1879,7 @@
   function getReply(q) {
     const t = q.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
     if (/service|module|offre/.test(t)) return 'AKILI ESG propose <strong>5 modules</strong> : Diagnostic ESG · Architecture narrative · Rédaction & score RADF · Design éditorial · Abonnement veille.';
-    if (/tarif|prix|fcfa/.test(t)) return 'Nos forfaits :<br>• <strong>Starter PME</strong> : 8–15 M FCFA<br>• <strong>Essential ETI</strong> : 20–40 M FCFA<br>• <strong>Premium filiale</strong> : 50–80 M FCFA<br>• <strong>Veille seule</strong> : 2–4 M FCFA/an';
+    if (/tarif|prix|fcfa/.test(t)) return 'Nos forfaits :<br>• <strong>Starter PME</strong> : 8 à 15 M FCFA<br>• <strong>Essential ETI</strong> : 20 à 40 M FCFA<br>• <strong>Premium filiale</strong> : 50 à 80 M FCFA<br>• <strong>Veille seule</strong> : 2 à 4 M FCFA/an';
     if (/radf|indice/.test(t)) return "Le <strong>RADF</strong> (Rhétorique · Adéquation · Données · Faits) est un indice propriétaire qui mesure l'écart entre vos engagements ESG déclarés et les preuves apportées.";
     if (/contact|rdv/.test(t)) return 'Vous pouvez nous joindre au <strong>+33 7 58 32 82 82</strong> ou via le <a href="#" onclick="showPage(\'contact\');toggleChat();return false;" style="color:var(--ochre)">formulaire de contact →</a>';
     return 'Je vous invite à <a href="#" onclick="showPage(\'contact\');toggleChat();return false;" style="color:var(--ochre)">nous contacter directement →</a> pour un échange personnalisé.';
@@ -1735,14 +1943,14 @@
       
       <h3><b>Les normes ESRS : nouveau référentiel</b></h3>
       <p>Les ESRS définissent les informations à publier. Elles sont organisées en deux grandes familles :</p>
-      <ul><li><strong>ESRS transversales</strong> (obligatoires pour tous) : ESRS 1 (Exigences générales), ESRS 2 (Informations générales – stratégie, gouvernance, analyse de matérialité)</li>
+      <ul><li><strong>ESRS transversales</strong> (obligatoires pour tous) : ESRS 1 (Exigences générales), ESRS 2 (Informations générales : stratégie, gouvernance, analyse de matérialité)</li>
       <li><strong>ESRS thématiques</strong> (selon la double matérialité) : Environnement (E1 à E5), Social (S1 à S4), Gouvernance (G1)</li></ul>
       <p>Pour une filiale africaine non cotée, seuls les indicateurs ESRS de niveau 1 et parfois 2 sont généralement requis (empreinte carbone Scope 1, 2 et une partie du Scope 3, effectifs par genre, écarts de rémunération, politiques anti-corruption, impacts sur les communautés).</p>
       
       <h3><b>Méthodologie : l’approche double matérialité</b></h3>
       <p>La CSRD introduit le concept de double matérialité :</p>
-      <ul><li><strong>Matérialité d’impact</strong> – Comment l’entreprise impacte l’environnement et la société (ex. : une filiale agricole qui consomme beaucoup d’eau)</li>
-      <li><strong>Matérialité financière</strong> – Comment les enjeux ESG affectent la performance financière (ex. : une usine exposée aux risques climatiques)</li></ul>
+      <ul><li><strong>Matérialité d’impact</strong> : Comment l’entreprise impacte l’environnement et la société (ex. : une filiale agricole qui consomme beaucoup d’eau)</li>
+      <li><strong>Matérialité financière</strong> : Comment les enjeux ESG affectent la performance financière (ex. : une usine exposée aux risques climatiques)</li></ul>
       <p>Processus d’évaluation (à adapter même pour une filiale) :</p>
       <ol><li>Cartographie des parties prenantes</li>
       <li>Identification des impacts, risques et opportunités</li>
@@ -1753,9 +1961,9 @@
       <p>Le rapport (au niveau du groupe européen) doit inclure : informations générales, gouvernance, analyse de matérialité, et pour chaque enjeu matériel : politiques, actions, objectifs, métriques. Les filiales africaines doivent fournir les données de base (KPIs) pour que le groupe puisse remplir ces sections.</p>
       
       <h3><b>Préparer la conformité CSRD</b></h3>
-      <p><strong>Phase 1 : Diagnostic et gap analysis</strong> – Évaluer l’écart entre vos données actuelles et les exigences ESRS, auditer vos systèmes de collecte.</p>
-      <p><strong>Phase 2 : Mise en œuvre</strong> – Réaliser l’analyse de double matérialité, déployer des outils légers de collecte (Excel structuré), former les équipes locales.</p>
-      <p><strong>Phase 3 : Production et audit</strong> – Rédiger ou alimenter le rapport conforme ESRS, organiser l’audit externe.</p>
+      <p><strong>Phase 1 : Diagnostic et gap analysis</strong> : Évaluer l’écart entre vos données actuelles et les exigences ESRS, auditer vos systèmes de collecte.</p>
+      <p><strong>Phase 2 : Mise en œuvre</strong> : Réaliser l’analyse de double matérialité, déployer des outils légers de collecte (Excel structuré), former les équipes locales.</p>
+      <p><strong>Phase 3 : Production et audit</strong> : Rédiger ou alimenter le rapport conforme ESRS, organiser l’audit externe.</p>
       
       <h3><b>Défis et opportunités</b></h3>
       <p><strong>Principaux défis (spécifiques aux filiales africaines)</strong> : disponibilité des données, compétences locales, coût perçu, fragilité des infrastructures.</p>
@@ -1822,8 +2030,8 @@
       <label class="form-label">1. Quelle est la taille de votre entreprise ?</label>
       <select class="form-select" id="q1" onchange="calcSimulateur()">
         <option value="">Sélectionnez</option>
-        <option value="pme">PME — moins de 250 salariés ou CA &lt; 50 M€</option>
-        <option value="eti">ETI — entre 250 et 5 000 salariés</option>
+        <option value="pme">PME : moins de 250 salariés ou CA &lt; 50 M€</option>
+        <option value="eti">ETI : entre 250 et 5 000 salariés</option>
         <option value="filiale">Filiale d'un groupe européen coté ou &gt; 500 M€ CA</option>
       </select>
     </div>
@@ -1839,8 +2047,8 @@
       <label class="form-label">3. Avez-vous des clients ou donneurs d'ordre européens ?</label>
       <select class="form-select" id="q3" onchange="calcSimulateur()">
         <option value="">Sélectionnez</option>
-        <option value="oui">Oui — ils nous demandent des données ESG</option>
-        <option value="non">Non — nous opérons uniquement en zone UEMOA</option>
+        <option value="oui">Oui : ils nous demandent des données ESG</option>
+        <option value="non">Non : nous opérons uniquement en zone UEMOA</option>
       </select>
     </div>
     <div class="simulateur-question">
@@ -1866,12 +2074,12 @@
     </div>
   </div>
 
-  <!-- ESRS RÉFÉRENTIEL MOCKUP — aperçu plateforme -->
+  <!-- ESRS RÉFÉRENTIEL MOCKUP : aperçu plateforme -->
   <div class="esrs-section">
     <div class="esrs-section-header">
-      <p class="section-eyebrow">AKILI ESG — Aperçu plateforme</p>
+      <p class="section-eyebrow">AKILI ESG · Aperçu plateforme</p>
       <h2>Voici les indicateurs<br>qui s'appliquent à votre entreprise.</h2>
-      <p>Chaque indicateur est traduit, guidé et relié à vos obligations réglementaires réelles — CSRD, Note 35 OHADA, EcoVadis.</p>
+      <p>Chaque indicateur est traduit, guidé et relié à vos obligations réglementaires réelles : CSRD, Note 35 OHADA, EcoVadis.</p>
     </div>
     <div class="esrs-browser">
       <div class="esrs-bar">
@@ -1950,8 +2158,8 @@
   </div>
 
   <footer>
-    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left:8px">L'intelligence au service de la durabilité</span></div>
-    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('blog')">Blog</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
+    <div class="footer-logo"><span class="brand-mark">A</span><span>AKILI ESG</span><span class="nav-slogan" style="margin-left:8px">L'intelligence au service des territoires et du développement durable</span></div>
+    <ul class="footer-links"><li><a onclick="showPage('home')">Accueil</a></li><li><a onclick="showPage('services')">Reporting</a></li><li><a onclick="showPage('territoires')">Territoires</a></li><li><a onclick="showPage('blog')">Blog</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul>
     <p class="footer-legal">© 2025 AKILI ESG · Abidjan, Côte d'Ivoire</p>
   </footer>
 </div>
@@ -1965,22 +2173,22 @@
     if (!q1 || !q2 || !q3 || !q4) return;
     let title = '', desc = '';
     if (q1 === 'filiale') {
-      title = 'CSRD / ESRS — Forfait Premium';
+      title = 'CSRD / ESRS · Forfait Premium';
       desc = 'En tant que filiale d\'un groupe européen, vous êtes directement concerné par la CSRD. Votre maison mère a besoin de vos données ESG selon les normes ESRS. Nous recommandons le forfait Premium (Modules 1 à 6) avec formation des équipes locales.';
     } else if (q2 === 'oui') {
-      title = 'Note 35 OHADA + BRVM — Forfait Essential';
+      title = 'Note 35 OHADA + BRVM · Forfait Essential';
       desc = 'Votre cotation BRVM vous soumet à des obligations de reporting extra-financier. Le forfait Essential (Modules 1 à 4) avec score RADF est la solution adaptée pour répondre aux attentes des investisseurs et régulateurs.';
     } else if (q3 === 'oui' && q1 === 'eti') {
-      title = 'VSME + Note 35 OHADA — Forfait Essential';
+      title = 'VSME + Note 35 OHADA · Forfait Essential';
       desc = 'Vos clients européens vous demandent des données ESG. Le standard VSME est le premier pas recommandé, complété par la Note 35 OHADA. Le forfait Essential couvre les deux.';
     } else if (q1 === 'pme' && q3 === 'oui') {
-      title = 'VSME — Forfait Starter';
+      title = 'VSME · Forfait Starter';
       desc = 'Pour répondre aux demandes de vos partenaires européens, le standard VSME est votre priorité. Le forfait Starter (Modules 1 + 3 + 4) vous permet de produire un premier rapport crédible en 8 semaines.';
     } else if (q3 === 'non') {
-      title = 'Note 35 OHADA — Forfait Starter';
+      title = 'Note 35 OHADA · Forfait Starter';
       desc = 'Sans obligation européenne directe, la Note 35 OHADA est votre cadre de référence. Le forfait Starter est idéal pour une première publication structurée, avec score RADF.';
     } else {
-      title = 'Diagnostic ESG personnalisé — Module 01';
+      title = 'Diagnostic ESG personnalisé · Module 01';
       desc = 'Votre situation mérite une analyse sur mesure. Nous recommandons de commencer par le Module 01 (Diagnostic ESG et double matérialité) pour cartographier précisément vos obligations.';
     }
     document.getElementById('sim-title').textContent = title;
