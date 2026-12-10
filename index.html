@@ -468,6 +468,45 @@
     .tz-photo { min-height: 0; aspect-ratio: 1; max-width: 280px; }
     .tz-membre h3 { font-size: 28px; }
   }
+
+  /* ── Pôle Territoires : les cinq métiers ── */
+  .tm-section { background: linear-gradient(180deg, var(--cream) 0%, var(--cream-dark) 100%); }
+  .tm-entete { max-width: 1280px; margin: 0 auto 44px; display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+  .tm-entete .tz-titre { margin-bottom: 0; }
+  .tm-chapo { max-width: 420px; font-size: 17px; color: var(--text-muted); }
+  .tm-grille { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 24px; }
+  .tm-carte { grid-column: span 2; position: relative; display: flex; flex-direction: column; padding: 34px 32px 30px; border-radius: 26px; background: #fff; border: 1px solid var(--border); box-shadow: 0 1px 2px rgba(27,50,40,.04); overflow: hidden; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+  .tm-carte:nth-child(4), .tm-carte:nth-child(5) { grid-column: span 3; }
+  .tm-carte::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, var(--ochre) 0%, var(--ochre-light) 100%); transform: scaleX(0); transform-origin: left; transition: transform .35s ease; }
+  .tm-carte:hover { transform: translateY(-6px); box-shadow: 0 28px 50px rgba(27,50,40,.12); border-color: rgba(200,133,58,.35); }
+  .tm-carte:hover::before { transform: scaleX(1); }
+  .tm-tete { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 26px; }
+  .tm-ico { width: 60px; height: 60px; border-radius: 18px; background: linear-gradient(150deg, var(--forest) 0%, var(--forest-light) 100%); display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 12px 24px rgba(27,50,40,.18); transition: transform .25s ease; }
+  .tm-carte:hover .tm-ico { transform: rotate(-4deg) scale(1.05); }
+  .tm-ico svg { width: 28px; height: 28px; fill: none; stroke: var(--ochre-light); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .tm-num { font-family: var(--font-display); font-weight: 700; font-size: 52px; line-height: .9; color: rgba(200,133,58,.2); }
+  .tm-carte h3 { font-family: var(--font-display); font-weight: 600; font-size: clamp(24px, 2vw, 28px); line-height: 1.15; color: var(--forest); margin-bottom: 12px; }
+  .tm-desc { font-size: 15.5px; line-height: 1.7; color: var(--text-muted); margin-bottom: 22px; }
+  .tm-liste { list-style: none; padding: 18px 0 0; margin: 0 0 26px; border-top: 1px solid var(--border); display: grid; gap: 10px; }
+  .tm-carte:nth-child(4) .tm-liste, .tm-carte:nth-child(5) .tm-liste { grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 20px; }
+  .tm-liste li { display: flex; gap: 10px; align-items: flex-start; font-size: 14.5px; line-height: 1.45; color: var(--forest); }
+  .tm-liste svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 1px; padding: 3px; border-radius: 50%; background: rgba(200,133,58,.14); fill: none; stroke: var(--ochre); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+  .tm-cta { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 999px; border: 1px solid var(--forest); background: transparent; color: var(--forest); font-family: var(--font-body); font-size: 14px; font-weight: 600; cursor: pointer; transition: background .2s ease, color .2s ease; }
+  .tm-cta span { transition: transform .2s ease; }
+  .tm-cta:hover { background: var(--forest); color: var(--cream); }
+  .tm-cta:hover span { transform: translateX(3px); }
+  @media (max-width: 1100px) {
+    .tm-grille { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .tm-carte, .tm-carte:nth-child(4) { grid-column: span 1; }
+    .tm-carte:nth-child(5) { grid-column: span 2; }
+    .tm-carte:nth-child(4) .tm-liste { grid-template-columns: minmax(0,1fr); }
+  }
+  @media (max-width: 700px) {
+    .tm-grille { grid-template-columns: minmax(0,1fr); gap: 18px; }
+    .tm-carte, .tm-carte:nth-child(4), .tm-carte:nth-child(5) { grid-column: auto; padding: 28px 22px 24px; }
+    .tm-carte:nth-child(5) .tm-liste { grid-template-columns: minmax(0,1fr); }
+    .tm-num { font-size: 42px; }
+  }
   /* ── RESPONSIVE COMPLET ── */
   /* Barre de navigation : 8 onglets depuis l'ajout de « Territoires » (09/12/2026).
      Le logo ne se tasse plus, les libellés ne passent plus sur deux lignes, et
@@ -1347,82 +1386,52 @@
       </div>
     </div>
   </section>
-  <div class="services-cards-section">
-    <div class="services-cards-header">
-      <p class="section-eyebrow">Nos métiers</p>
-      <h2>Cinq métiers au service<br>des territoires.</h2>
-      <p>Pour les collectivités, les entreprises et les institutions, entre l'Afrique et l'Europe.</p>
+  <section class="tz-section tm-section">
+    <div class="tm-entete">
+      <div>
+        <p class="tz-sur">Nos métiers</p>
+        <h2 class="tz-titre">Cinq métiers au service des territoires</h2>
+      </div>
+      <p class="tm-chapo">Pour les collectivités, les entreprises et les institutions, entre l'Afrique et l'Europe.</p>
     </div>
-    <div class="services-cards-grid">
-
-      <div class="service-card">
-        <div class="service-card-icon green">🧭</div>
-        <h3 class="service-card-title">Intelligence territoriale</h3>
-        <p class="service-card-desc">Connaître un territoire avant d'y agir : ses atouts, ses acteurs, ses filières et ses opportunités, en Afrique comme en Europe.</p>
-        <div class="service-card-bullets">
-          <span class="service-bullet">Diagnostic de territoire</span>
-          <span class="service-bullet">Cartographie des acteurs</span>
-          <span class="service-bullet">Veille en Côte d'Ivoire et en Europe</span>
-          <span class="service-bullet">Notes d'opportunités</span>
-        </div>
-        <button class="service-card-cta" onclick="contacterPole('Territoires')">Nous contacter →</button>
-      </div>
-
-      <div class="service-card">
-        <div class="service-card-icon ochre">🤝</div>
-        <h3 class="service-card-title">Développement commercial et économique en Europe</h3>
-        <p class="service-card-desc">Aider les territoires africains et leurs entreprises à trouver des partenaires, des clients et des investisseurs en France, en Belgique, en Italie et au Luxembourg.</p>
-        <div class="service-card-bullets">
-          <span class="service-bullet">Étude de marché cible</span>
-          <span class="service-bullet">Partenaires, acheteurs, investisseurs</span>
-          <span class="service-bullet">Rendez-vous d'affaires et missions</span>
-          <span class="service-bullet">Suivi des contacts</span>
-        </div>
-        <button class="service-card-cta" onclick="contacterPole('Territoires')">Nous contacter →</button>
-      </div>
-
-      <div class="service-card">
-        <div class="service-card-icon blue">🌍</div>
-        <h3 class="service-card-title">Coopération entre collectivités et jumelages</h3>
-        <p class="service-card-desc">Mettre en relation les collectivités africaines avec des collectivités françaises, belges, italiennes et luxembourgeoises, et faire vivre les jumelages.</p>
-        <div class="service-card-bullets">
-          <span class="service-bullet">Recherche de collectivités partenaires</span>
-          <span class="service-bullet">Accords de coopération et jumelages</span>
-          <span class="service-bullet">Visites de délégations</span>
-          <span class="service-bullet">Suivi des projets communs</span>
-        </div>
-        <button class="service-card-cta" onclick="contacterPole('Territoires')">Nous contacter →</button>
-      </div>
-
-      <div class="service-card">
-        <div class="service-card-icon green">🎤</div>
-        <h3 class="service-card-title">Événements institutionnels</h3>
-        <p class="service-card-desc">Concevoir et organiser vos forums, rencontres, visites officielles et délégations, de l'invitation au compte rendu.</p>
-        <div class="service-card-bullets">
-          <span class="service-bullet">Programme et intervenants</span>
-          <span class="service-bullet">Logistique, accueil, protocole</span>
-          <span class="service-bullet">Délégations Afrique et Europe</span>
-          <span class="service-bullet">Couverture texte, photo, vidéo</span>
-        </div>
-        <button class="service-card-cta" onclick="contacterPole('Territoires')">Nous contacter →</button>
-      </div>
-
-      <div class="service-card">
-        <div class="service-card-icon ochre">📣</div>
-        <h3 class="service-card-title">Communication institutionnelle</h3>
-        <p class="service-card-desc">Communiqués, relations presse, films, podcasts, site institutionnel et formation de vos équipes au numérique et à l'IA.</p>
-        <div class="service-card-bullets">
-          <span class="service-bullet">Communiqués et relations presse</span>
-          <span class="service-bullet">Films, reportages, podcasts</span>
-          <span class="service-bullet">Site institutionnel</span>
-          <span class="service-bullet">Formation au numérique et à l'IA</span>
-        </div>
-        <button class="service-card-cta" onclick="contacterPole('Territoires')">Nous contacter →</button>
-      </div>
-
+    <div class="tm-grille">
+      <article class="tm-carte">
+        <div class="tm-tete"><span class="tm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21ZM12 12.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg></span><span class="tm-num">01</span></div>
+        <h3>Intelligence territoriale</h3>
+        <p class="tm-desc">Connaître un territoire avant d'y agir : ses atouts, ses acteurs, ses filières et ses opportunités, en Afrique comme en Europe.</p>
+        <ul class="tm-liste"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Diagnostic de territoire</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Cartographie des acteurs</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Veille en Côte d'Ivoire et en Europe</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Notes d'opportunités</span></li></ul>
+        <button class="tm-cta" onclick="contacterPole('Territoires')">Parler de ce besoin <span aria-hidden="true">→</span></button>
+      </article>
+      <article class="tm-carte">
+        <div class="tm-tete"><span class="tm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><span class="tm-num">02</span></div>
+        <h3>Développement commercial et économique en Europe</h3>
+        <p class="tm-desc">Aider les territoires africains et leurs entreprises à trouver des partenaires, des clients et des investisseurs en France, en Belgique, en Italie et au Luxembourg.</p>
+        <ul class="tm-liste"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Étude de marché cible</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Partenaires, acheteurs, investisseurs</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Rendez-vous d'affaires et missions</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Suivi des contacts</span></li></ul>
+        <button class="tm-cta" onclick="contacterPole('Territoires')">Parler de ce besoin <span aria-hidden="true">→</span></button>
+      </article>
+      <article class="tm-carte">
+        <div class="tm-tete"><span class="tm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l4-3 4 3v11M13 21V6l3-2 3 2v15M8 14h2M8 17h2M15 10h2M15 14h2M15 17h2"/></svg></span><span class="tm-num">03</span></div>
+        <h3>Coopération entre collectivités et jumelages</h3>
+        <p class="tm-desc">Mettre en relation les collectivités africaines avec des collectivités françaises, belges, italiennes et luxembourgeoises, et faire vivre les jumelages.</p>
+        <ul class="tm-liste"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Recherche de collectivités partenaires</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Accords de coopération et jumelages</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Visites de délégations</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Suivi des projets communs</span></li></ul>
+        <button class="tm-cta" onclick="contacterPole('Territoires')">Parler de ce besoin <span aria-hidden="true">→</span></button>
+      </article>
+      <article class="tm-carte">
+        <div class="tm-tete"><span class="tm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16v13H4zM4 11h16M8 3v6M16 3v6M8 15h3"/></svg></span><span class="tm-num">04</span></div>
+        <h3>Événements institutionnels</h3>
+        <p class="tm-desc">Concevoir et organiser vos forums, rencontres, visites officielles et délégations, de l'invitation au compte rendu.</p>
+        <ul class="tm-liste"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Programme et intervenants</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Logistique, accueil, protocole</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Délégations Afrique et Europe</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Couverture texte, photo, vidéo</span></li></ul>
+        <button class="tm-cta" onclick="contacterPole('Territoires')">Parler de ce besoin <span aria-hidden="true">→</span></button>
+      </article>
+      <article class="tm-carte">
+        <div class="tm-tete"><span class="tm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l6 4V6L7 10H4ZM16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg></span><span class="tm-num">05</span></div>
+        <h3>Communication institutionnelle</h3>
+        <p class="tm-desc">Communiqués, relations presse, films, podcasts, site institutionnel et formation de vos équipes au numérique et à l'IA.</p>
+        <ul class="tm-liste"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Communiqués et relations presse</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Films, reportages, podcasts</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Site institutionnel</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Formation au numérique et à l'IA</span></li></ul>
+        <button class="tm-cta" onclick="contacterPole('Territoires')">Parler de ce besoin <span aria-hidden="true">→</span></button>
+      </article>
     </div>
-  </div>
-
+  </section>
   <section class="tz-section">
     <p class="tz-sur">Notre méthode</p>
     <h2 class="tz-titre">Comprendre, relier, faire entendre</h2>
