@@ -1,0 +1,39 @@
+titre: Simulateur · Quel référentiel s'applique à vous&nbsp;? · AKILI ESG
+description: Répondez à 4 questions pour identifier en 2 minutes le cadre réglementaire ESG qui s'applique à votre entreprise et le module AKILI ESG adapté.
+---
+<section class="entete-page sombre">
+  <div class="wrap">
+    <span class="pastille">Outil de diagnostic gratuit</span>
+    <h1>Quel référentiel <em>s'applique à vous&nbsp;?</em></h1>
+    <p class="lead">Répondez à 4 questions pour identifier en 2 minutes le cadre réglementaire qui s'applique à votre entreprise et le module AKILI ESG le plus adapté à votre situation.</p>
+  </div>
+</section>
+
+<section style="padding-top:56px">
+  <div class="wrap etroit">
+    <form id="simulateur" class="boite" onsubmit="return false">
+      <label>1. Quelle est la taille de votre entreprise&nbsp;?
+        <select name="q1"><option value="">Sélectionnez</option><option value="pme">PME : moins de 250 salariés ou CA inférieur à 50 M€</option><option value="eti">ETI : entre 250 et 5 000 salariés</option><option value="filiale">Filiale d'un groupe européen coté ou de plus de 500 M€ de CA</option></select>
+      </label>
+      <label>2. Êtes-vous coté sur la BRVM&nbsp;?
+        <select name="q2"><option value="">Sélectionnez</option><option value="oui">Oui</option><option value="non">Non</option></select>
+      </label>
+      <label>3. Avez-vous des clients ou donneurs d'ordre européens&nbsp;?
+        <select name="q3"><option value="">Sélectionnez</option><option value="oui">Oui : ils nous demandent des données ESG</option><option value="non">Non : nous opérons uniquement en zone UEMOA</option></select>
+      </label>
+      <label>4. Avez-vous déjà publié un rapport ESG ou extra-financier&nbsp;?
+        <select name="q4"><option value="">Sélectionnez</option><option value="non">Non, c'est une première</option><option value="partiel">Oui, de façon informelle ou partielle</option><option value="oui">Oui, un rapport structuré chaque année</option></select>
+      </label>
+      <div class="resultat" id="sim-resultat" hidden aria-live="polite">
+        <span class="etiquette">Votre recommandation</span>
+        <h3 id="sim-titre"></h3>
+        <p id="sim-texte"></p>
+        <div class="actions" style="margin-top:0"><a class="btn btn-plein" href="https://calendly.com/karamokobehdiaby/30min" target="_blank" rel="noopener">Demander une démo sur ce cas</a><a class="btn btn-ligne sans" href="reporting.html#forfaits">Voir les formules</a></div>
+      </div>
+    </form>
+    <div class="appel" style="margin-top:48px;grid-template-columns:1fr">
+      <div><span class="etiquette">Une question spécifique&nbsp;?</span><h2 style="font-size:30px;margin-top:6px">Parlons de votre situation.</h2><p class="lead">30 minutes d'échange sans engagement pour clarifier votre contexte réglementaire.</p>
+      <div class="actions"><a class="btn btn-plein" href="contact.html">Prendre rendez-vous</a></div></div>
+    </div>
+  </div>
+</section>
