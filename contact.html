@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · AKILI ESG</title>
+<meta name="description" content="Prenez rendez-vous avec AKILI ESG : premier échange de 30 minutes sans engagement. Abidjan, Plateau, Côte d&#x27;Ivoire. Afrique de l&#x27;Ouest et Europe.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231B3228'/%3E%3Ctext x='16' y='23' font-family='Georgia%2C serif' font-size='20' fill='%23C8853A' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav" aria-label="Navigation principale">
+    <a class="logo" href="index.html">AKILI <span>ESG</span></a>
+    <input type="checkbox" id="bascule" aria-label="Ouvrir le menu">
+    <label for="bascule" class="burger">Menu</label>
+    <ul class="menu">
+      <li><details><summary>Nos offres</summary>
+        <ul class="sous">
+          <li><a href="plateforme.html"><b>La plateforme AKILI ESG</b><small>Tout votre reporting ESG en un seul outil</small></a></li>
+          <li><a href="reporting.html"><b>Reporting de durabilité</b><small>Note 35 OHADA, VSME, CSRD, EcoVadis, carbone</small></a></li>
+          <li><a href="reporting.html#forfaits"><b>Formules</b><small>Des formules adaptées à votre taille</small></a></li>
+          <li><a href="territoires.html"><b>AKILI ESG Territoires</b><small>Collectivités et institutions, Afrique et Europe</small></a></li>
+        </ul></details></li>
+      <li><details><summary>Notre approche</summary>
+        <ul class="sous">
+          <li><a href="methode.html"><b>Notre méthode</b><small>Du diagnostic au rapport publié</small></a></li>
+          <li><a href="methode.html#radf"><b>L'indice RADF</b><small>Mesurer l'écart entre discours et preuves</small></a></li>
+          <li><a href="simulateur.html"><b>Simulateur</b><small>Quel référentiel s'applique à vous&nbsp;?</small></a></li>
+        </ul></details></li>
+      <li><details><summary>Ressources</summary>
+        <ul class="sous">
+          <li><a href="blog.html"><b>Blog</b><small>Le reporting ESG expliqué simplement</small></a></li>
+          <li><a href="faq.html"><b>FAQ réglementaire</b><small>Les questions que tout le monde pose</small></a></li>
+          <li><a href="simulateur.html"><b>Simulateur</b><small>Votre diagnostic en 2 minutes</small></a></li>
+        </ul></details></li>
+      <li><details><summary>À propos</summary>
+        <ul class="sous">
+          <li><a href="histoire.html"><b>Notre histoire</b><small>Pourquoi AKILI ESG est né</small></a></li>
+          <li><a href="equipe.html"><b>L'équipe</b><small>Une expertise de terrain et de recherche</small></a></li>
+          <li><a href="contact.html"><b>Contact</b><small>Parlons de votre projet</small></a></li>
+        </ul></details></li>
+      <li><a class="connexion" href="https://app.akiliesg.com/login" target="_blank" rel="noopener">Connexion</a></li>
+      <li><a class="btn btn-plein" href="https://calendly.com/karamokobehdiaby/30min" target="_blank" rel="noopener">Prendre rendez-vous</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section class="entete-page">
+  <div class="wrap colonnes">
+    <div>
+      <span class="pastille">Nous écrire</span>
+      <h1>Parlons de <em>votre projet.</em></h1>
+      <p class="lead">Que vous débutiez votre première publication ou que vous souhaitiez structurer votre démarche CSRD, nous vous proposons un premier échange de 30 minutes sans engagement.</p>
+      <ul class="coord" style="margin-top:32px">
+        <li><small>Rendez-vous</small><a href="https://calendly.com/karamokobehdiaby/30min" target="_blank" rel="noopener">Choisir un créneau sur Calendly</a></li>
+        <li><small>Téléphone</small><a href="tel:+33616483558">+33 6 16 48 35 58</a></li>
+        <li><small>WhatsApp</small><a href="https://wa.me/33616483558?text=Bonjour%20Karamoko%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20vos%20services%20AKILI%20ESG." target="_blank" rel="noopener">Écrire sur WhatsApp</a></li>
+        <li><small>LinkedIn</small><a href="https://www.linkedin.com/in/karamoko-diaby-ab92a76b/" target="_blank" rel="noopener">Karamoko Diaby</a></li>
+        <li><small>Bureau</small>Abidjan, Plateau, Côte d'Ivoire</li>
+        <li><small>Zone d'intervention</small>Afrique de l'Ouest (CEDEAO, OHADA) et Europe</li>
+      </ul>
+    </div>
+    <form class="boite" action="https://formspree.io/f/maqvdvwv" method="POST">
+      <h2 style="font-size:28px">Demande de rendez-vous</h2>
+      <p class="choix-formule" id="choix-formule" hidden></p>
+      <input type="hidden" name="formule" id="formule">
+      <div class="paire">
+        <label>Prénom<input name="prenom" required autocomplete="given-name"></label>
+        <label>Nom<input name="nom" required autocomplete="family-name"></label>
+      </div>
+      <label>Email professionnel<input type="email" name="email" required autocomplete="email"></label>
+      <div class="paire">
+        <label>Organisation<input name="organisation" autocomplete="organization"></label>
+        <label>Pays de l'organisation
+          <select name="pays">
+            <option value="">Sélectionnez</option>
+            <option>Côte d'Ivoire</option><option>Bénin</option><option>Burkina Faso</option><option>Cameroun</option><option>Ghana</option><option>Guinée</option><option>Mali</option><option>Niger</option><option>Sénégal</option><option>Togo</option><option>Autre pays d'Afrique</option><option>France</option><option>Belgique</option><option>Luxembourg</option><option>Italie</option><option>Suisse</option><option>Autre pays d'Europe</option><option>Autre pays</option>
+          </select>
+        </label>
+      </div>
+      <label>Votre demande concerne
+        <select name="pole" required>
+          <option value="">Sélectionnez un pôle</option>
+          <option>AKILI ESG Reporting : reporting de durabilité</option>
+          <option>AKILI ESG Territoires : collectivités et institutions</option>
+          <option>La plateforme AKILI ESG (démo)</option>
+          <option>Je ne sais pas encore</option>
+        </select>
+      </label>
+      <label>Votre besoin
+        <select name="besoin">
+          <option value="">Sélectionnez une option</option>
+          <option>Première publication VSME / Note 35 OHADA (PME)</option>
+          <option>Rapport de durabilité CSRD (ETI / filiale)</option>
+          <option>Audit et score RADF d'un rapport existant</option>
+          <option>Accompagnement EcoVadis</option>
+          <option>Bilan carbone</option>
+          <option>Formation des équipes</option>
+          <option>Abonnement veille réglementaire</option>
+          <option>Projet de territoire ou de coopération</option>
+          <option>Autre / je ne sais pas encore</option>
+        </select>
+      </label>
+      <label>Message (facultatif)<textarea name="message"></textarea></label>
+      <button class="btn btn-plein" type="submit">Envoyer la demande</button>
+      <p class="petit">Réponse sous 48 heures ouvrées. Premier échange de 30 minutes sans engagement.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="pied">
+      <div>
+        <a class="logo" href="index.html">AKILI <span>ESG</span></a>
+        <p class="slogan">L'intelligence au service des territoires et de la durabilité.</p>
+      </div>
+      <div><h4>Nos offres</h4><ul>
+        <li><a href="plateforme.html">Plateforme</a></li>
+        <li><a href="reporting.html">Reporting</a></li>
+        <li><a href="reporting.html#forfaits">Formules</a></li>
+        <li><a href="territoires.html">Territoires</a></li></ul></div>
+      <div><h4>Approche</h4><ul>
+        <li><a href="methode.html">Méthode</a></li>
+        <li><a href="methode.html#radf">Indice RADF</a></li>
+        <li><a href="simulateur.html">Simulateur</a></li></ul></div>
+      <div><h4>Ressources</h4><ul>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="faq.html">FAQ</a></li></ul></div>
+      <div><h4>À propos</h4><ul>
+        <li><a href="histoire.html">Notre histoire</a></li>
+        <li><a href="equipe.html">Équipe</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://www.linkedin.com/in/karamoko-diaby-ab92a76b/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="bas">
+      <span>© 2026 AKILI ESG · Abidjan, Côte d'Ivoire</span>
+      <span>Note 35 OHADA · Taxonomie ivoirienne · VSME · CSRD · EcoVadis</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
