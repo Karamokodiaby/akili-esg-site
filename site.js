@@ -75,7 +75,7 @@
       var t, d;
       if (q1 === 'filiale') {
         t = 'CSRD / ESRS · Formule Premium';
-        d = "En tant que filiale d'un groupe européen, vous êtes directement concerné par la CSRD. Votre maison mère a besoin de vos données ESG selon les normes ESRS. Nous recommandons la formule Premium (modules 1 à 6) avec formation des équipes locales.";
+        d = "En tant que filiale d'un groupe européen, vous pouvez être concerné par la CSRD. Si votre groupe dépasse 1 000 salariés et 450 M€ de chiffre d'affaires, votre maison mère a besoin de vos données ESG selon les normes ESRS. Nous recommandons la formule Premium (modules 1 à 6) avec formation des équipes locales.";
       } else if (q2 === 'oui') {
         t = 'Note 35 OHADA + BRVM · Formule Essential';
         d = "Votre cotation BRVM vous soumet à des obligations de reporting extra-financier. La formule Essential (modules 1 à 4) avec score RADF est la solution adaptée pour répondre aux attentes des investisseurs et régulateurs.";
